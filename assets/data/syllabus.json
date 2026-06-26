@@ -1,0 +1,2174 @@
+
+{
+    "semesters": [
+    {
+    "semesterNumber": 1,
+    "courses": [
+    {
+      "code": "CSC1CJ101",
+      "title": "Fundamentals of Computers and Computational Thinking",
+      "type": "Major",
+      "hasSyllabus": true,
+      "modules": [
+        {
+          "moduleNumber": 1,
+          "title": "History and Evolution of Computing System",
+          "units": [
+            "Evolution of Computers History, Generations",
+            "Overview of Computer System - Von Neumann Model, Number Systems",
+            "Number Conversion and Digital Codes",
+            "Pioneers and Contributors of Computing Systems",
+            "Computing Systems Past to Present"
+          ]
+        },
+        {
+          "moduleNumber": 2,
+          "title": "Hardware",
+          "units": [
+            "Electronic Components - Active Components",
+            "Electronic Components - Passive Components",
+            "Motherboard Components - CPU, Cooling Fan, RAM, Expansion Slots",
+            "Motherboard Components - BIOS/UEFI, SATA/NVMe, Network Interface",
+            "Computer Components - SMPS, Motherboard, Storage Devices",
+            "Computer Components - RAM, ROM, Cache"
+          ]
+        },
+        {
+          "moduleNumber": 3,
+          "title": "Software",
+          "units": [
+            "Softwares - Application Software, System Software",
+            "Operating Systems - Types, Hardware Software Compatibility, Booting",
+            "OS Installation - Bootable Media, Disk Partitioning, File Systems",
+            "Device Drivers"
+          ]
+        },
+        {
+          "moduleNumber": 4,
+          "title": "Computer Science and Computational Thinking",
+          "units": [
+            "Computer Science - Role in Modern Era",
+            "Problem Solving - Defining the Problem, Systematic Approach",
+            "Computational Thinking - Decomposition, Pattern Identification, Abstraction",
+            "Logical Thinking - Inductive and Deductive Reasoning",
+            "Algorithmic Thinking",
+            "Algorithm - Qualities of a Good Algorithm",
+            "Flowchart - Symbols, Examples, Raptor"
+          ]
+        },
+        {
+          "moduleNumber": 5,
+          "title": "Lab Activities",
+          "units": [
+            "Identify electronic and motherboard components",
+            "Assembling and disassembling a computer system",
+            "BIOS/UEFI configuration",
+            "OS installation (single and dual booting)",
+            "Algorithm and flowchart implementation using RAPTOR"
+          ]
+        }
+      ],
+      "references": [
+        "Gary B. Shelly, Thomas J. Cashman, Misty E. Vermaat, Cengage Learning",
+        "Pradeep K. Sinha, Priti Sinha, Computer Fundamentals, BPB Publications",
+        "Kevin Wilson, Computer Hardware: The Illustrated Guide",
+        "John Hanna, OS Installation 101",
+        "David Riley, Kenny Hunt, Computational thinking for modern solver",
+        "R.G. Dromey, How to solve it by Computer, PHI"
+      ]
+    },
+    {
+      "title": "Minor Course 1",
+      "type": "Minor",
+      "hasSyllabus": false
+    },
+    {
+      "title": "Minor Course 2",
+      "type": "Minor",
+      "hasSyllabus": false
+    },
+    {
+      "code": "ENG1FA101",
+      "title": "English Language Skills for Sciences",
+      "type": "AEC",
+      "hasSyllabus": true,
+      "modules": [
+        {
+          "moduleNumber": 1,
+          "title": "Perceptions (Unlocking the Cosmic Secrets)",
+          "units": [
+            "Introduction",
+            "Questioning the Universe - Stephen Hawking",
+            "Above Pate Valley - Gary Snyder",
+            "The Last Stand - Documentary"
+          ]
+        },
+        {
+          "moduleNumber": 2,
+          "title": "Dimensions (Science, Society and Environment)",
+          "units": [
+            "Introduction",
+            "Science and Dogma - Pushpa M Bhargava",
+            "The Dangers of Climate Change - Carl Sagan",
+            "Light on a Dark Lady: Trends in Biochemical Sciences - Anne Piper"
+          ]
+        },
+        {
+          "moduleNumber": 3,
+          "title": "Viewpoints (Exploring Scientific Pathways)",
+          "units": [
+            "Introduction",
+            "The Peace of Wild Things - Wendell Berry",
+            "A Day in the Country - Anton Chekhov",
+            "C V Raman as a Science Communicator: A Historical Perspective - G V Pavan Kumar"
+          ]
+        },
+        {
+          "moduleNumber": 4,
+          "title": "Expressions",
+          "units": [
+            "Introduction",
+            "The Red Room - H.G Wells",
+            "Writing your Academic Statement of Purpose",
+            "Understanding and Preparing your Personal Statement"
+          ]
+        }
+      ],
+      "references": [
+        "Creative Language Games by Dominique Collet",
+        "Cambridge English resources (www.cambridgeenglish.org)"
+      ]
+    },
+    {
+      "title": "Language Course",
+      "type": "Language",
+      "hasSyllabus": false
+    },
+    {
+      "title": "Multi-Disciplinary Course (MDC)",
+      "type": "MDC",
+      "hasSyllabus": false
+    }
+  ]
+    },
+
+    {
+    "semesterNumber": 2,
+    "courses": [
+        {
+        "code": "CSC2CJ101",
+        "title": "Fundamentals of Programming (C Language)",
+        "type": "Major",
+        "hasSyllabus": true,
+        "modules": [
+            {
+            "moduleNumber": 1,
+            "title": "Introduction to C Language",
+            "units": [
+                "History of C, Importance of C, sample programs",
+                "Character set, Tokens, Constants, Variables, Data types",
+                "Operators - Arithmetic, Relational, Logical, Assignment, Increment, Decrement, Conditional, Bitwise",
+                "Managing Input and Output Operators"
+            ]
+        },
+        {
+          "moduleNumber": 2,
+          "title": "Decision Making, Branching and Looping",
+          "units": [
+            "Decision making with If - simple If, If else, nested If else, else If ladder",
+            "Switch statement, conditional operator, Goto statement",
+            "Loops: while, do while, for statements and nested loops",
+            "Jumps in loops - break, continue"
+          ]
+        },
+        {
+          "moduleNumber": 3,
+          "title": "Arrays and Functions",
+          "units": [
+            "One dimensional array declaration, initialization and accessing",
+            "Two dimensional array declaration, initialization and accessing",
+            "Multi dimensional array, dynamic array",
+            "Strings - Reading, Writing, Arithmetic operations on characters",
+            "Functions - Need, Elements of user defined functions and definition",
+            "Return values, function call and declaration, call by value and call by reference",
+            "Categories of functions, Nesting of functions",
+            "Recursion and command line arguments",
+            "Passing arrays and strings to functions"
+          ]
+        },
+        {
+          "moduleNumber": 4,
+          "title": "Storage Classes, Structure and Union, Pointers",
+          "units": [
+            "Storage classes - scope, visibility and lifetime of variables",
+            "Structure and Union - Defining, initialization, arrays of structure",
+            "Pointers - definition, declaring and initializing pointers",
+            "Pointers and arrays, pointers and functions, pointers and structure",
+            "Dynamic memory allocation and memory management functions"
+          ]
+        },
+        {
+          "moduleNumber": 5,
+          "title": "Hands-on Problem Solving Using C",
+          "units": [
+            "Variables, Data types, Constants and Operators practice",
+            "Decision making and loop statement programs",
+            "Arrays, Functions and Strings practice",
+            "Structures and Union programs",
+            "Pointers practice programs"
+          ]
+        }
+      ],
+      "references": [
+        "Gottfried, Programming with C, McGraw-Hill",
+        "Schaum's Outline - Programming with C",
+        "Reema Thareja, Computer Fundamentals and Programming in C"
+      ]
+    },
+    {
+      "title": "Minor Course 1",
+      "type": "Minor",
+      "hasSyllabus": false
+    },
+    {
+      "title": "Minor Course 2",
+      "type": "Minor",
+      "hasSyllabus": false
+    },
+    {
+      "code": "ENG2FA103",
+      "title": "Advanced English Language Skills for Sciences",
+      "type": "AEC",
+      "hasSyllabus": true,
+      "modules": [
+        {
+          "moduleNumber": 1,
+          "title": "Sound Cloud",
+          "units": [
+            "The Fourth State of Matter - Jo Ann Beard",
+            "Relativity - Sarah Howe",
+            "The Cure - Robert Smith",
+            "Only an Axe Away - P Baburaj and C Sarat Chandran"
+          ]
+        },
+        {
+          "moduleNumber": 2,
+          "title": "Book Share",
+          "units": [
+            "Wonders of Science: Printed version of Albert Einstein's 1930 Berlin Speech",
+            "All Palaces are Temporary Palaces - Rosebud Ben-Oni",
+            "The Star - Arthur C. Clarke",
+            "We live in the age of Cancer - Dr. Siddhartha Mukherjee meets Adam Rutherford"
+          ]
+        },
+        {
+          "moduleNumber": 3,
+          "title": "Expressions",
+          "units": [
+            "On Earth As in the Heavens - Neil deGrasse Tyson",
+            "Pi - Wislawa Szymborska",
+            "A Study in Emerald - Neil Gaiman",
+            "A Love Poem for Lonely Prime Numbers - Harry Baker"
+          ]
+        },
+        {
+          "moduleNumber": 4,
+          "title": "Word",
+          "units": [
+            "Nonclay: The Liquid Turning Desert to Farmland - Rachel Lovell",
+            "Preface to the Reader - Meditations On First Philosophy by Rene Descartes",
+            "A Trip to Infinity (2022) - Science Documentary",
+            "Scientific Temper by Indian Scientists"
+          ]
+        }
+      ],
+      "references": []
+    },
+    {
+      "title": "Language Course",
+      "type": "Language",
+      "hasSyllabus": false
+    },
+    {
+      "title": "Multi-Disciplinary Course (MDC)",
+      "type": "MDC",
+      "hasSyllabus": false
+    }
+  ]
+},
+
+{
+  "semesterNumber": 3,
+  "courses": [
+    {
+      "code": "CSC3CJ201",
+      "title": "Software Project Management",
+      "type": "Major",
+      "hasSyllabus": true,
+      "modules": [
+        {
+          "moduleNumber": 1,
+          "title": "Introduction to Software Project Management",
+          "units": [
+            "Software projects vs other types of projects",
+            "Activities covered by software project management",
+            "Categorization of software projects, project as a system",
+            "Management control, project portfolio"
+          ]
+        },
+        {
+          "moduleNumber": 2,
+          "title": "Project Evaluation and Estimation",
+          "units": [
+            "Strategic assessment, technical assessment, cost benefit analysis",
+            "Cash flow forecasting, cost benefit evaluation techniques",
+            "Risk evaluation, software effort estimation techniques",
+            "Function point analysis, COCOMO cost estimation model"
+          ]
+        },
+        {
+          "moduleNumber": 3,
+          "title": "Activity Planning and Risk Management",
+          "units": [
+            "Objectives of activity planning, project schedules",
+            "Network planning models - CPM, PERT",
+            "Risk identification, risk assessment, risk planning and management",
+            "PERT technique, activity on node network"
+          ]
+        },
+        {
+          "moduleNumber": 4,
+          "title": "Resource Allocation and Monitoring",
+          "units": [
+            "Nature of resources, identifying resource requirements",
+            "Scheduling resources, cost schedules",
+            "Creating the framework, collecting the data",
+            "Visualizing progress, cost monitoring, earned value analysis"
+          ]
+        },
+        {
+          "moduleNumber": 5,
+          "title": "Project Management Tools",
+          "units": [
+            "Introduction to project management software tools",
+            "MS Project / open source alternatives for scheduling",
+            "Gantt chart preparation",
+            "Case studies on real-world project management"
+          ]
+        }
+      ],
+      "references": [
+        "Bob Hughes, Mike Cotterell, Software Project Management, McGraw-Hill",
+        "Roger S. Pressman, Software Engineering: A Practitioner's Approach"
+      ]
+    },
+    {
+      "code": "CSC3CJ202",
+      "title": "Data Structures and Algorithm",
+      "type": "Major",
+      "hasSyllabus": true,
+      "modules": [
+        {
+          "moduleNumber": 1,
+          "title": "Introduction to Data Structures and Algorithms",
+          "units": [
+            "Basic concepts of data structures, abstract data types",
+            "Algorithm analysis, time and space complexity",
+            "Asymptotic notations - Big O, Omega, Theta",
+            "Arrays and their operations"
+          ]
+        },
+        {
+          "moduleNumber": 2,
+          "title": "Linear Data Structures",
+          "units": [
+            "Stacks - operations, applications, infix to postfix conversion",
+            "Queues - operations, circular queue, priority queue",
+            "Linked Lists - singly, doubly, circular linked lists",
+            "Operations on linked lists - insertion, deletion, traversal"
+          ]
+        },
+        {
+          "moduleNumber": 3,
+          "title": "Non-Linear Data Structures",
+          "units": [
+            "Trees - binary trees, binary search trees",
+            "Tree traversals - inorder, preorder, postorder",
+            "Graphs - representation, types of graphs",
+            "Graph traversals - BFS, DFS"
+          ]
+        },
+        {
+          "moduleNumber": 4,
+          "title": "Sorting and Searching Algorithms",
+          "units": [
+            "Sorting - bubble sort, selection sort, insertion sort",
+            "Sorting - merge sort, quick sort, heap sort",
+            "Searching - linear search, binary search",
+            "Hashing - hash functions, collision resolution techniques"
+          ]
+        },
+        {
+          "moduleNumber": 5,
+          "title": "Lab Activities",
+          "units": [
+            "Implementation of stacks and queues",
+            "Implementation of linked lists",
+            "Implementation of tree and graph traversals",
+            "Implementation of sorting and searching algorithms"
+          ]
+        }
+      ],
+      "references": [
+        "Seymour Lipschutz, Data Structures with C, Schaum's Outline",
+        "Mark Allen Weiss, Data Structures and Algorithm Analysis",
+        "Ellis Horowitz, Sartaj Sahni, Fundamentals of Data Structures"
+      ]
+    },
+    {
+      "title": "Minor Course 1",
+      "type": "Minor",
+      "hasSyllabus": false
+    },
+    {
+      "title": "Minor Course 2",
+      "type": "Minor",
+      "hasSyllabus": false
+    },
+    {
+      "code": "ENG3FV108",
+      "title": "Framing Values: Literary and Cultural Narratives for Sciences",
+      "type": "VAC",
+      "hasSyllabus": true,
+      "modules": [
+        {
+          "moduleNumber": 1,
+          "title": "Constitution",
+          "units": [
+            "Excerpt from 'Ambedkar', The Makers of Modern India - Ramachandra Guha",
+            "Fragrance of Peace - Irom Sharmila",
+            "Up Against Bondage from Untouchables: My Family's Triumphant Escape from India's Caste System - Narendra Jadhav",
+            "Court (Marathi) - Dir. Chaitanya Tamhane"
+          ]
+        },
+        {
+          "moduleNumber": 2,
+          "title": "Inclusiveness",
+          "units": [
+            "We Refugees - Benjamin Zephaniah",
+            "2023 Nobel Prize Acceptance Speech - Narges Mohammadi",
+            "Immigrant Song - Sun Yung Shin",
+            "The Dog of Titwal - Saadat Hasan Manto"
+          ]
+        },
+        {
+          "moduleNumber": 3,
+          "title": "Environment",
+          "units": [
+            "Deep Ecology Basic Principles: Biocentric Equality - Arne Naess and George Sessions",
+            "The Queen of Trees - Documentary Analysis",
+            "What She Said poems - Tevakulattar and Kapilar (translated by A K Ramanujan)",
+            "A Fable for Tomorrow, excerpt from The Silent Spring - Rachel Carson",
+            "Dear Future Generations: Sorry - Prince Ea"
+          ]
+        },
+        {
+          "moduleNumber": 4,
+          "title": "Ethics and Values",
+          "units": [
+            "Cyber security in the age of AI",
+            "Recovery from physical wounds easy but hard to heal mental disturbance - Acid attack survivor Anmol Rodriguez",
+            "Social Media, Ethics and the Privacy Paradox - Nadine Barrett-Maitland and Jenice Lynch"
+          ]
+        }
+      ],
+      "references": [
+        "Durga Das Basu, Introduction to the Constitution of India, LexisNexis",
+        "Leila Seth, We, the Children of India: The Preamble to Our Constitution",
+        "Mahendra Pal Singh, V.N. Shukla's Constitution of India",
+        "B.R. Ambedkar Selected Speeches, Prasar Bharati",
+        "How Racism Makes Us Sick, TED Talk",
+        "The Inequalities AI Is Creating, and Deepening",
+        "Why Diversity Matters by Katherine W. Phillips, Scientific American"
+      ]
+    },
+    {
+      "title": "Multi-Disciplinary Course (MDC)",
+      "type": "MDC",
+      "hasSyllabus": false
+    }
+  ]
+},
+{
+  "semesterNumber": 4,
+  "courses": [
+    {
+      "code": "CSC4CJ203",
+      "title": "Database Management System",
+      "type": "Major",
+      "hasSyllabus": true,
+      "modules": [
+        {
+          "moduleNumber": 1,
+          "title": "Database System - Concept",
+          "units": [
+            "Introduction, Characteristics of the Database Approach",
+            "Actors on the Scene, Workers behind the Scene, Advantages of Using the DBMS Approach, File system vs Database",
+            "Data Models, Schemas, and Instances, Three-Schema Architecture and Data Independence",
+            "Database Languages and Interfaces",
+            "Structured, Semi Structured and Unstructured Database"
+          ]
+        },
+        {
+          "moduleNumber": 2,
+          "title": "Database Design",
+          "units": [
+            "ER Model - Basic concepts, entity set and attributes, notations",
+            "Relationships and constraints, cardinality, participation, notations, weak entities",
+            "Relational Model Concepts - Domains, Attributes, Tuples, and Relations, Values and NULLs in the Tuple",
+            "Relational Model Constraints and Relational Database Schemas",
+            "Relational Database Design - Atomic Domain and Normalization - 1NF, 2NF, 3NF, BCNF",
+            "4NF, 5NF"
+          ]
+        },
+        {
+          "moduleNumber": 3,
+          "title": "Query Languages",
+          "units": [
+            "SQL - Introduction to Structured Query Language",
+            "Data Definition Language (DDL), Table definitions and operations",
+            "SQL DML (Data Manipulation Language) - SQL queries on single and multiple tables",
+            "Nested queries (correlated and non-correlated), Aggregation and grouping, Views, assertions, Triggers, SQL data types",
+            "Introduction to NoSQL Databases",
+            "Main characteristics of Key-value DB (examples from Redis), Document DB (examples from MongoDB)"
+          ]
+        },
+        {
+          "moduleNumber": 4,
+          "title": "Transaction Processing, Concurrency Control",
+          "units": [
+            "Transaction Processing - Introduction, Transaction and System Concepts",
+            "Desirable Properties of Transactions",
+            "Characterizing Schedules Based on Recoverability and Serializability",
+            "Transaction Support in SQL",
+            "Introduction to Concurrency Control - Two-Phase Locking Techniques"
+          ]
+        },
+        {
+          "moduleNumber": 5,
+          "title": "DBMS Lab",
+          "units": [
+            "Case study and problem statement formulation",
+            "ER Diagram design from identified problem statement",
+            "Converting ER Model to Relational Model",
+            "Normalization up to Third Normal Form",
+            "Creation of Tables using SQL - data types, primary/foreign keys, altering and dropping tables",
+            "Practicing DML commands - Insert, Select, Update, Delete",
+            "Practicing Queries using ANY, ALL, IN, EXISTS, NOT EXISTS, UNION, INTERSECT, CONSTRAINTS",
+            "Practicing Sub queries (Nested, Correlated) and Joins (Inner, Outer, Equi)",
+            "Practice Queries using COUNT, SUM, AVG, MAX, MIN, GROUP BY, HAVING, VIEWS Creation and Dropping",
+            "Install and Configure MongoDB to execute NoSQL Commands"
+          ]
+        }
+      ],
+      "references": [
+        "Avi Silberschatz, Henry F. Korth, S. Sudarshan, Database System Concepts (6th Edition), McGraw-Hill",
+        "Raghu Ramakrishnan, Johannes Gehrke, Database Management Systems (3rd Edition), McGraw-Hill"
+      ]
+    },
+    {
+      "code": "CSC4CJ204",
+      "title": "Fundamentals of Python Programming",
+      "type": "Major",
+      "hasSyllabus": true,
+      "modules": [
+        {
+          "moduleNumber": 1,
+          "title": "Fundamentals of Python",
+          "units": [
+            "Features of Python, Identifiers, Keywords, Variables, Operators, Operands, Expressions and Data types",
+            "Precedence and Associativity, Indentation, Comments",
+            "Input, Output and Import functions, Mathematical functions, range function, Type Conversions",
+            "Decision-making Structures",
+            "Looping Structures",
+            "Control Statements"
+          ]
+        },
+        {
+          "moduleNumber": 2,
+          "title": "Functions and Modules",
+          "units": [
+            "Function Definition, Function Calling, Flow of Execution, Parameters and Arguments",
+            "Types of Function Arguments - Required, Keyword, Positional and Variable length arguments",
+            "Scope and lifetime of variables",
+            "Types of Functions - Recursive, Anonymous, Functions with more than one return value, Void Functions",
+            "Built in modules, User defined modules and packages"
+          ]
+        },
+        {
+          "moduleNumber": 3,
+          "title": "Data Structures in Python",
+          "units": [
+            "Strings - Indexing, Traversal, Slicing, Joining, and Splitting of Strings, Formatting Strings, Operation and Methods of Strings",
+            "Lists - Indexing and Traversal, Slicing, Joining, and Splitting of Lists, Operations and Methods of Lists",
+            "Tuples - Indexing and Traversal, Operations and Methods of Tuples",
+            "Dictionaries - Accessing and Modifying key-value pairs in Dictionary, Operations and Methods",
+            "Sets - Creation and Operations of Sets"
+          ]
+        },
+        {
+          "moduleNumber": 4,
+          "title": "Introduction to Scientific Computing in Python",
+          "units": [
+            "Introduction to NumPy Arrays - Advantage of NumPy Arrays, Creation of NumPy Arrays",
+            "Computation on NumPy Arrays - Universal Functions, Broadcasting, Fancy Indexing",
+            "Introduction to Pandas - Pandas Series and Pandas Data Frames, construction from arrays, explicit indices, and dictionaries",
+            "Introduction to Matplotlib Basic plotting - Line plots, Scatter plots, Bar plots, Histograms and Pie charts"
+          ]
+        },
+        {
+          "moduleNumber": 5,
+          "title": "Hands-on Data Structures",
+          "units": [
+            "Demonstrate basic data types using interactive interpreter",
+            "Arithmetic operations, distance between two points, area of a circle",
+            "Odd/even check, sum of first n natural numbers, leap year check",
+            "Sum of digits of a 4-digit integer",
+            "Largest of three numbers using functions, prime check, factorial using recursion",
+            "Palindrome check, tuple item existence check",
+            "Set operations - intersection, union, difference, symmetric difference",
+            "Telephone directory using dictionary",
+            "Matrix multiplication using NumPy",
+            "Pandas series from dictionary and ndarray",
+            "Line plot for heights and weights of a group of people",
+            "Capstone project: Build a practical application using any one package with visualization tools"
+          ]
+        }
+      ],
+      "references": [
+        "Jeeva Jose, Taming Python By Programming, Khanna Book Publishing, 2017",
+        "Gowrishankar S, Veena A, Introduction to Python Programming, Chapman & Hall/CRC Press, 2018",
+        "Allen Downey, Think Python, Green Tea Press, 2nd ed., 2009",
+        "Jake VanderPlas, Python Data Science Handbook, O'Reilly Media, 2016",
+        "Ben Stephenson, The Python Workbook, Springer International, 2016"
+      ]
+    },
+    {
+      "code": "CSC4CJ205",
+      "title": "Computer Networks",
+      "type": "Major",
+      "hasSyllabus": true,
+      "modules": [
+        {
+          "moduleNumber": 1,
+          "title": "Introduction to Computer Networks and Network Models",
+          "units": [
+            "Types of computer networks, Internet, Intranet, Network topologies, Network classifications",
+            "Network Architecture Models - Layered architecture approach, OSI Reference Model, TCP/IP",
+            "Physical Layer - Analog signal, digital signal, Analog to Digital, Digital to Analog, maximum data rate of a channel",
+            "Transmission media (guided and unguided transmission media)",
+            "Multiplexing (frequency division multiplexing, time division multiplexing, wavelength division multiplexing)"
+          ]
+        },
+        {
+          "moduleNumber": 2,
+          "title": "Data Link Layer",
+          "units": [
+            "Data link layer services, error detection - Types of errors, Single bit error and Burst error, VRC, LRC, CRC, Checksum, Hamming code",
+            "Error correction techniques, error recovery protocols (stop and wait, go back n, selective repeat)",
+            "Multiple access protocols (TDMA/FDP, CDMA/FDD/CSMA/CD, CSMA/CA)",
+            "Datalink and MAC addressing, Ethernet, Polling",
+            "IEEE Standards - Wireless LANs, Ethernet, Bluetooth"
+          ]
+        },
+        {
+          "moduleNumber": 3,
+          "title": "Network Layer",
+          "units": [
+            "Networking and Internetworking devices - Repeaters, Bridges, Routers, Gateways, Firewall",
+            "Logical addressing - IPv4 and IPv6 addresses, Network Address Translation (NAT), Internet protocols, internetworking, Datagram",
+            "Transition from IPv4 to IPv6",
+            "Address Mapping - Error reporting and multicasting, Delivery",
+            "Forwarding and Routing algorithms, Distance Vector Routing",
+            "Link State Routing, Dijkstra"
+          ]
+        },
+        {
+          "moduleNumber": 4,
+          "title": "Transport Layer and Application Layer",
+          "units": [
+            "Transport layer, Process-to-process Delivery: UDP, TCP",
+            "Congestion control and Quality of Service",
+            "Domain Name Systems - Remote Login, Email",
+            "FTP, WWW, HTTP",
+            "Introductory concepts on Network management and Mail transfer: SNMP",
+            "SMTP"
+          ]
+        },
+        {
+          "moduleNumber": 5,
+          "title": "Hands-on Computer Networks",
+          "units": [
+            "Identifying Networking Hardware components (Jacks, Cables, Tools)",
+            "IP address configuring",
+            "Crimping",
+            "Configuring network host - setting hostname, assigning IP address",
+            "Configuring the Network Interface card",
+            "Setup a Wired LAN with more than two systems",
+            "Setup a Wireless LAN with more than two systems",
+            "Setting up Internet services - File Transfer Protocol (FTP)",
+            "Simple Mail Transfer Protocol (SMTP) and Post Office Protocol (POP)",
+            "Setting up Intranet Services - Network File System (NFS)",
+            "Capstone Project: Build a practical application using Wired Network"
+          ]
+        }
+      ],
+      "references": [
+        "Behrouz A. Forouzan, Introduction to Data Communications and Networking, TMH",
+        "Andrew S. Tanenbaum, Computer Networks, PHI",
+        "William Stallings, Data and Computer Communications, VIIth Edition, Pearson Education"
+      ]
+    },
+    {
+      "code": "ENG4FV109",
+      "title": "Framing Perspectives: Literary and Cultural Narratives for Sciences",
+      "type": "VAC",
+      "hasSyllabus": true,
+      "modules": [
+        {
+          "moduleNumber": 1,
+          "title": "Human Rights",
+          "units": [
+            "Integrating Human Rights, Leave No One Behind, and Gender Equality into UN Cooperation Frameworks - United Nations Sustainable Development Group",
+            "On The Rule of the Road - A.G. Gardiner",
+            "Humanities vs Science - S Radhakrishnan",
+            "I Am a Cat - Dir. Kon Ichikawa"
+          ]
+        },
+        {
+          "moduleNumber": 2,
+          "title": "Professional Ethics and Scientific Temper",
+          "units": [
+            "The Self - Unseeing - Thomas Hardy",
+            "Karma - Khushwant Singh",
+            "Excerpt from All in a Drop: How Antony Van Leeuwenhoek Discovered an Invisible World - Lori Alexander",
+            "The Boy Who Harnessed the Wind - Dir. Chiwetel Ejiofor"
+          ]
+        },
+        {
+          "moduleNumber": 3,
+          "title": "Understanding Gender",
+          "units": [
+            "The Yellow Wallpaper - Charlotte Perkins Gilman",
+            "Don't be Beautiful - Nikita Gill",
+            "The Biology of Gender, from DNA to the Brain - Karissa Sanbonmatsu",
+            "Introduction to Strategy: The Empowerment of Women and Girls with Disabilities - UN Women"
+          ]
+        },
+        {
+          "moduleNumber": 4,
+          "title": "Mindfulness",
+          "units": [
+            "Factories Are Eyesores - Baldoon Dhingra",
+            "Stigma Shame and Silence, from Positive Lives: The Story of Ashok and Others with HIV - Kalpana Jain",
+            "Chapter I from A Long Walk to Water - Linda Sue Park",
+            "The Poisoned Bread - Bandhu Madhav"
+          ]
+        }
+      ],
+      "references": [
+        "Frankenstein's Daughters: Women Writing Science Fiction - Jane Donawerth",
+        "Pale Blue Dot - Carl Sagan",
+        "Lilavati's Daughters: The Women Scientists of India - Ed. Rohini Godbole and Ram Ramaswamy",
+        "Predicts The Future - Isaac Asimov",
+        "Vanka - Anton Chekhov",
+        "The Sanatorium of Trees - Veeran Kutty",
+        "Where is the Friend's House? - Dir. Abbas Kiarostami",
+        "We are Water Protectors - Carole Lindstrom, illustrated by Michaela Goade",
+        "Gift in Green - Sarah Joseph",
+        "A Day in the Life of Ruby - Special Book by Special Kids"
+      ]
+    },
+    {
+      "code": "ENG4FS111",
+      "title": "Contemporary Language Skills for Sciences",
+      "type": "SEC",
+      "hasSyllabus": true,
+      "modules": [
+        {
+          "moduleNumber": 1,
+          "title": "Scientific Attitude",
+          "units": [
+            "Scientists and the Power of Imagination",
+            "The Man Who Knew Infinity - Dir. Matthew Brown",
+            "What's Expected of Us? - Ted Chiang",
+            "Singularity - Marie Howe"
+          ]
+        },
+        {
+          "moduleNumber": 2,
+          "title": "Scientific Language",
+          "units": [
+            "Ep #103: Worldwide Effort Says Together Science Can - '60 seconds Science' - Scientific American Podcast",
+            "5 Ideas for teaching science vocabulary words",
+            "Scientific Reasoning (Chap 2) from Philosophy of Science: A Very Short Introduction - Samir Okasha",
+            "You can't completely trust your memories, but that doesn't make them any less important - David Linden"
+          ]
+        },
+        {
+          "moduleNumber": 3,
+          "title": "Scientific Imagination",
+          "units": [
+            "On the Interpretation of Nature and the Empire of Man (Book I to X) - Francis Bacon",
+            "An Interview with Steven Shapin, author of The Scientific Life: A Moral History of a Late Modern Vocation",
+            "Imagination Without Images: Aphantasia and Science Fiction Readers and Writers - Kim Zarins",
+            "Galactic Portraits as Ekphrasis - Sudeep Sen"
+          ]
+        },
+        {
+          "moduleNumber": 4,
+          "title": "Scientific Presentations",
+          "units": [
+            "The life of Galileo - Bertolt Brecht (Chapter 13 - Crosses the Italian Border, The Discorsi)",
+            "Tips for creating and giving scientific presentations",
+            "Science Presentations - guidelines",
+            "Team Presentations: Best Practices to Collaborate More Efficiently - Jordan Turner"
+          ]
+        }
+      ],
+      "references": []
+    },
+    {
+      "title": "Value added course (VAC)",
+      "type": "VAC",
+      "hasSyllabus": false
+    }
+  ]
+},
+
+{
+  "semesterNumber": 5,
+  "courses": [
+    {
+      "code": "CSC5CJ301",
+      "title": "Data Mining",
+      "type": "Major",
+      "hasSyllabus": true,
+      "modules": [
+        {
+          "moduleNumber": 1,
+          "title": "Introduction to Data Mining",
+          "units": [
+            "Introduction - Data mining defining, KDD vs Data mining, DBMS vs data mining",
+            "What kind of data can be mined - database data, data warehouse, transactional data, other types",
+            "What kind of patterns can be mined - Class/Concept Description, Mining Frequent Patterns, Associations and Correlations, Classification and Regression for Predictive Analysis, cluster analysis, outlier analysis",
+            "Technologies used - statistics, machine learning, database systems and warehouse, information retrieval"
+          ]
+        },
+        {
+          "moduleNumber": 2,
+          "title": "Data Preprocessing",
+          "units": [
+            "Data Preprocessing - An Overview",
+            "Data Cleaning - missing value, noisy data, Data Cleaning as a Process",
+            "Data Integration - Entity Identification Problem, Redundancy and Correlation Analysis, Tuple Duplication, Data Value Conflict Detection and Resolution",
+            "Data Reduction - Wavelet Transforms, Principal Components Analysis, Attribute Subset Selection, Regression and Log-Linear Models, Parametric Data Reduction, Histograms",
+            "Data Transformation and Data Discretization - Data Transformation by Normalization, Discretization by Binning"
+          ]
+        },
+        {
+          "moduleNumber": 3,
+          "title": "Association Rule Mining and Classification",
+          "units": [
+            "Introduction to Association Rule Mining - Frequent Itemset, Closed Itemset, and Association Rules",
+            "Frequent Itemset Mining Apriori Algorithm, Generating Association Rules from Frequent Itemsets",
+            "Introduction to classification - Decision tree",
+            "Attribute Selection measures in decision tree",
+            "Bayes Classification methods",
+            "Techniques to Improve Classification Accuracy"
+          ]
+        },
+        {
+          "moduleNumber": 4,
+          "title": "Clustering and Outlier Detection",
+          "units": [
+            "Introduction to unsupervised techniques - challenges",
+            "Clustering - K Means",
+            "Variants of K-Means",
+            "Hierarchical clustering",
+            "Density Based clustering - DBScan",
+            "Introduction to outliers and novelty detection",
+            "Recommender system"
+          ]
+        },
+        {
+          "moduleNumber": 5,
+          "title": "Open Ended Module - Case Studies",
+          "units": [
+            "Real-world applications of data mining",
+            "Case studies and projects",
+            "Ethical considerations in data mining"
+          ]
+        }
+      ],
+      "references": [
+        "Han, J., Kamber, M., and Pei, J., Data mining: Concepts and techniques, Morgan Kaufmann, 2011",
+        "Arun K. Pujari, Data Mining Techniques",
+        "Jiawei Han and Micheline Kamber, Data Mining Concepts and Techniques, Second Edition, Elsevier",
+        "Pang Ning Tan, Michael Steinbach and Vipin Kumar, Introduction To Data Mining, Pearson Education, 2007"
+      ]
+    },
+    {
+      "code": "CSC5CJ302",
+      "title": "Object Oriented Programming (Java)",
+      "type": "Major",
+      "hasSyllabus": true,
+      "modules": [
+        {
+          "moduleNumber": 1,
+          "title": "Review of OOPs and Introduction to Java",
+          "units": [
+            "Overview of OOPs Concept",
+            "History of Java and Java Virtual Machine",
+            "Basic Structure of Java Programming - Data Types, Operators, Expression and Control Statement",
+            "Arrays and String - One Dimensional Array, Multidimensional Array, String Operations",
+            "Scanner, Type Conversion and Casting",
+            "Introduction to Class and Objects - Definition of Class and Objects, Access Modifier",
+            "Constructor and Inheritance - Types of Constructors, Types of Inheritance, use of extends, super, final, this keyword",
+            "Method Overriding, Method Overloading and Dynamic Method Dispatch - Programming implementation",
+            "Interface, Abstract Class and Packages - Programming implementation"
+          ]
+        },
+        {
+          "moduleNumber": 2,
+          "title": "Exception and I/O Operations",
+          "units": [
+            "Exception - Basic Concept of exception and Exception Hierarchy",
+            "Managing Exception - Use of try, catch, finally blocks, throw and throws keyword",
+            "Managing Input/Output files in Java - Importance of I/O Operations, BufferedInputStream, BufferedOutputStream",
+            "File Operations - Programming implementation of FileInputStream, FileOutputStream, FileReader, FileWriter"
+          ]
+        },
+        {
+          "moduleNumber": 3,
+          "title": "Multithreading and Database Connectivity",
+          "units": [
+            "Thread - Concept of Thread and Thread state",
+            "Programming Implementation of Thread - Using extending thread class and Runnable interface, Thread Priorities",
+            "Database Programming - Basic Concept of Database and JDBC Driver, Connecting with Database",
+            "Querying Database - Programming implementation of creating table, insert and update values using preparedStatement, Statement object and querying using ResultSet and ResultSetMetadata"
+          ]
+        },
+        {
+          "moduleNumber": 4,
+          "title": "GUI Programming",
+          "units": [
+            "Introduction to GUI Application - AWT Basics, Introduction to IDE",
+            "Swing Programming - Introduction of Model-View-Controller Pattern",
+            "Introduction to layout Management - Fundamental controls used in SWING",
+            "Event Handling - Basic Knowledge of Event Handling (Event Class and Event Listener)"
+          ]
+        },
+        {
+          "moduleNumber": 5,
+          "title": "Hands-on Programming in Java",
+          "units": [
+            "String and Arrays operations, Multi-Dimensional Array implementation",
+            "Object Oriented Programming Concepts - class/object implementation, constructor invocation order, method overloading and overriding",
+            "Exception Handling and Multithreading - try-catch-finally, multi thread programs using Thread class and Runnable interface",
+            "GUI Application with Database - mouse/key events, fetching data, form validation, tabular data display, login program, registration form with JDBC",
+            "Case Study and Project - Build an application for shop management system (Admin Login, Product registration, stock management, product selling, employee salary)"
+          ]
+        }
+      ],
+      "references": [
+        "Herbert Schildt, Java: The Complete Reference, 12th Edition, Tata McGraw-Hill",
+        "C. Thomas Wu, An introduction to Object-oriented programming with Java, 5th Edition, McGraw-Hill, 2009",
+        "Y. Daniel Liang, Introduction to Java programming, Comprehensive Version, 10th Edition, Prentice Hall India, 2013",
+        "K. Arnold, J. Gosling, David Holmes, The JAVA programming language, 4th Edition, Addison-Wesley, 2005"
+      ]
+    },
+    {
+      "code": "CSC5CJ303",
+      "title": "Full Stack Web Development",
+      "type": "Major",
+      "hasSyllabus": true,
+      "modules": [
+        {
+          "moduleNumber": 1,
+          "title": "HTML and CSS",
+          "units": [
+            "Introduction to HTML5 - Tags, Attribute and Elements, Doctype Element, Comments",
+            "Semantic tags - Headings, Paragraphs, and Formatting Text, Lists, Links, Images",
+            "Forms and Tables, Introduction CSS, Applying CSS to HTML",
+            "Selectors, Properties and Values, CSS Colors and Backgrounds, CSS Box Model",
+            "CSS Margins, Padding, and Borders, CSS Text and Font Properties, Webpage Layout, Responsive web design"
+          ]
+        },
+        {
+          "moduleNumber": 2,
+          "title": "JavaScript and Node.JS",
+          "units": [
+            "Introduction to JavaScript - Applying JavaScript (internal and external), Understanding JS Syntax",
+            "Introduction to Document and Window Object, Variables and Operators, Data Types and Num Type Conversion",
+            "Math and String Manipulation, Objects and Arrays, Date and Time, Conditional Statements",
+            "Switch Case, Looping in JS, Functions",
+            "Node.JS Overview - Basics and Setup, Node.JS Console, Node.JS Command Utilities, Node.JS Modules",
+            "Node.JS Concepts - Node.JS Events, Node.JS with Express.js, Node.JS Database Access"
+          ]
+        },
+        {
+          "moduleNumber": 3,
+          "title": "React.JS",
+          "units": [
+            "Introduction, Templating using JSX",
+            "Components, State and Props, Lifecycle of Components, Rendering List and Portals",
+            "Redux and Redux Saga, Immutable.js, Service Side Rendering",
+            "Unit Testing",
+            "Webpack"
+          ]
+        },
+        {
+          "moduleNumber": 4,
+          "title": "MongoDB",
+          "units": [
+            "SQL and NoSQL Concepts",
+            "Create and Manage MongoDB",
+            "Migration of Data into MongoDB",
+            "MongoDB with PHP",
+            "MongoDB with Node.JS",
+            "Services Offered by MongoDB"
+          ]
+        },
+        {
+          "moduleNumber": 5,
+          "title": "Practical Implementations of Full Stack Web Development",
+          "units": [
+            "Webpage Development using HTML and CSS",
+            "Webpage Development using JavaScript and Node.JS",
+            "Webpage Development using React.JS with Backend MongoDB",
+            "Case Study / Project"
+          ]
+        }
+      ],
+      "references": [
+        "Ikram Hawramani, HTML, CSS and JavaScript for Complete Beginners, Amazon Digital Services LLC - KDP Print US, 2018",
+        "Ravi Kant Soni, Full Stack AngularJS for Java Developers, Apress, 2017",
+        "Chris Northwood, The Full Stack Developer: Your Essential Guide to the Everyday Skills Expected of a Modern Full Stack Web Developer, Apress, 2018",
+        "Aneeta Sharma, Full-Stack Web Development with Vue.Js and Node, Packt Publishing, 2018",
+        "Manu Sharma, MongoDB Complete Guide, BPB Publications, 2021"
+      ]
+    },
+    {
+      "type": "ElectiveGroups",
+      "title": "Choose 2 Electives (Same Specialization Group)",
+      "groups": [
+        {
+          "groupName": "Data Science",
+          "courses": [
+            {
+              "title": "Mathematical and Statistical Foundations for Data Science",
+              "hasSyllabus": true,
+              "modules": [
+                {
+                  "moduleNumber": 1,
+                  "title": "Linear Algebra",
+                  "units": [
+                    "Scalars, Vectors, Matrices and Tensors, Vector Arithmetic - Addition, Subtraction, Multiplication, Division, Vector Dot Product, Vector Scalar Multiplication",
+                    "Matrix Multiplication, Identity and Inverse Matrices, Linear dependence and Span, Norms, Diagonal and Orthogonal Matrices",
+                    "Eigenvectors and Eigenvalues, Eigen Decomposition",
+                    "Singular Value Decomposition",
+                    "The Trace Operator, The Determinant",
+                    "Principal Component Analysis"
+                  ]
+                },
+                {
+                  "moduleNumber": 2,
+                  "title": "Probability",
+                  "units": [
+                    "Random Variables, Probability Distributions",
+                    "Marginal Probability, Conditional Probability",
+                    "The Chain Rule of Conditional Probabilities",
+                    "Independence and Conditional Independence",
+                    "Expectation, Variance and Covariance",
+                    "Common Probability Distributions - Bernoulli Distribution, Binomial, Normal and Poisson Distribution",
+                    "Bayes' Rule"
+                  ]
+                },
+                {
+                  "moduleNumber": 3,
+                  "title": "Basic Statistics",
+                  "units": [
+                    "Measures of Central Tendency",
+                    "Measures of Dispersion",
+                    "Skewness, Kurtosis",
+                    "Correlation and Regression"
+                  ]
+                },
+                {
+                  "moduleNumber": 4,
+                  "title": "Sampling and Hypothesis Testing",
+                  "units": [
+                    "Sampling distributions of the sample mean and the sample variance for a normal population",
+                    "Point and interval estimation",
+                    "Sampling distributions (Chi-square, t, F, Z)",
+                    "Hypothesis testing",
+                    "One tailed and two-tailed tests, Analysis of variance, ANOVA, One way and two way classifications"
+                  ]
+                },
+                {
+                  "moduleNumber": 5,
+                  "title": "Open Ended Module",
+                  "units": [
+                    "Mathematical/Python implementation problems covering Linear Algebra (vector and matrix arithmetic, SVD, eigenvalues/vectors)",
+                    "Basic Statistics problems (mean/median/mode, range/variance/standard deviation)",
+                    "Application of Probability problems (combinations, contingency tables, Bayes' theorem, normal distribution)",
+                    "Sampling and Hypothesis Testing problems (Central Limit Theorem, Chi-square analysis)"
+                  ]
+                }
+              ],
+              "references": [
+                "Ian Goodfellow, Yoshua Bengio, and Aaron Courville, Deep Learning, MIT Press, 2017",
+                "Gilbert Strang, Introduction to Linear Algebra, 5th ed., Wellesley-Cambridge Press, 2016",
+                "S. Ross, Introduction to Probability and Statistics for Engineers and Scientists, Third Edition, Elsevier, 2004"
+              ]
+            },
+            {
+              "title": "Exploratory Data Analysis",
+              "hasSyllabus": true,
+              "modules": [
+                {
+                  "moduleNumber": 1,
+                  "title": "Introduction to Data Visualization",
+                  "units": [
+                    "Data types - structured/unstructured, qualitative/quantitative, continuous/discrete, primary/secondary, data attributes (nominal, ordinal, interval, ratio)",
+                    "Introduction to data visualization, importance, overview of Matplotlib, Seaborn, Folium, Bokeh",
+                    "Comparison Plots - line chart, bar chart, radar chart",
+                    "Relation Plots - scatter, bubble, correlogram, heatmap",
+                    "Composition Plots - pie, stacked bar, stacked area, Venn diagram",
+                    "Distribution Plots - histogram, density plot, box plot, violin plot",
+                    "Geo Plots - dot map, choropleth map, connection map"
+                  ]
+                },
+                {
+                  "moduleNumber": 2,
+                  "title": "Data Visualization with Matplotlib",
+                  "units": [
+                    "Introduction, overview of plots",
+                    "Pyplot basics - creating/closing figures, format strings, plotting, plotting using pandas DataFrames, displaying/saving figures",
+                    "Basic text and legend functions - labels, titles, text, annotations, legends",
+                    "Basic plots - bar, pie, stacked bar/area, histogram, box, scatter, bubble",
+                    "Layouts - subplots, tight layout, radar charts, GridSpec",
+                    "Images - basic image operations, writing mathematical expressions"
+                  ]
+                },
+                {
+                  "moduleNumber": 3,
+                  "title": "Simplifying Visualizations using Seaborn",
+                  "units": [
+                    "Introduction and advantages of Seaborn, relation plot, line plot, box plot, heat map",
+                    "Controlling figure aesthetics - figure styles, removing axes spines, contexts",
+                    "Color palettes - categorical, sequential, diverging",
+                    "Interesting plots - bar plots, kernel density estimation, bivariate distributions, pairwise relationships, violin plots"
+                  ]
+                },
+                {
+                  "moduleNumber": 4,
+                  "title": "Plotting Geospatial Data",
+                  "units": [
+                    "Introduction to Geoplotlib and its design principles",
+                    "Geospatial visualizations - choropleth plot, GeoJSON file",
+                    "Introduction to Folium, Building a Google map from geocoded data",
+                    "Making things interactive with Bokeh - concepts, interfaces, output",
+                    "Bokeh server, presentation, integrating, adding widgets"
+                  ]
+                },
+                {
+                  "moduleNumber": 5,
+                  "title": "Open Ended Module",
+                  "units": [
+                    "Implement practical programs covering line charts, bar charts, radar charts, scatter plots (Matplotlib/Seaborn)",
+                    "Correlogram heatmaps, pie charts, stacked bar/area charts, Venn diagrams",
+                    "Histograms, density plots, box plots, violin plots",
+                    "Dot maps, choropleth maps, connection maps (Folium/Matplotlib)"
+                  ]
+                }
+              ],
+              "references": [
+                "Tim Grobmann and Mario Dobler, Data Visualization Workshop, Packt Publishing",
+                "Kristen Sosulski, Data Visualization Made Simple, Taylor & Francis, 2019",
+                "Dr. Pooja, Data Visualization with Python: Exploring Matplotlib, Seaborn, and Bokeh, BPB Online, 2023",
+                "Claus O. Wilke, Fundamentals of Data Visualization, O'Reilly Media, 2019",
+                "Jake VanderPlas, Python Data Science Handbook, O'Reilly Media, 2016"
+              ]
+            }
+          ]
+        },
+        {
+          "groupName": "AI and ML",
+          "courses": [
+            {
+              "title": "Machine Learning Algorithms",
+              "hasSyllabus": true,
+              "modules": [
+                {
+                  "moduleNumber": 1,
+                  "title": "Mathematical Foundation for Machine Learning",
+                  "units": [
+                    "Introduction to key concepts - features, labels, training, testing",
+                    "Designing a learning system, Types of learning - supervised, unsupervised, reinforcement",
+                    "Introduction to linear algebra - vectors, vector operations (addition, subtraction, scalar multiplication)",
+                    "Matrices - matrix operations, Eigenvalues and eigenvectors",
+                    "Foundations of probability for ML - Random variable, probability distributions (Normal and Gaussian), Naive Bayes"
+                  ]
+                },
+                {
+                  "moduleNumber": 2,
+                  "title": "Feature Engineering and Preprocessing",
+                  "units": [
+                    "Data preprocessing and feature engineering - data representation, preprocessing",
+                    "Features and types",
+                    "Dimensionality reduction - feature identification",
+                    "Feature selection",
+                    "Feature extraction - feature importance"
+                  ]
+                },
+                {
+                  "moduleNumber": 3,
+                  "title": "Regression and Classification",
+                  "units": [
+                    "Regression - linear, non-linear regression, Evaluation metrics for regression",
+                    "Classification - binary, multi-class, multi-label",
+                    "Lazy learners (KNN), tree-based techniques (Decision Tree), kernel-based techniques (SVM), probabilistic techniques (Naive Bayes), ensembled techniques (bagging, boosting, voting)",
+                    "Evaluation metrics for classification"
+                  ]
+                },
+                {
+                  "moduleNumber": 4,
+                  "title": "Clustering and Rule Mining",
+                  "units": [
+                    "Clustering - partitioning based (K-Means)",
+                    "Hierarchical based (Divisive)",
+                    "Rule mining - Apriori algorithm, FP Growth, association rules",
+                    "Outlier detection - LOF"
+                  ]
+                },
+                {
+                  "moduleNumber": 5,
+                  "title": "Open Ended Module",
+                  "units": [
+                    "Ethical considerations in machine learning",
+                    "McCulloch-Pitts neurons, Hebb's networks",
+                    "Hopfield networks, Boltzmann machines",
+                    "Reinforcement Learning - Markov Decision Processes (MDPs), Q-learning"
+                  ]
+                }
+              ],
+              "references": [
+                "Ethem Alpaydin, Introduction to Machine Learning, 3rd Edition, PHI",
+                "Tom M. Mitchell, Machine Learning, McGraw-Hill",
+                "Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong, Mathematics for Machine Learning",
+                "Christopher M. Bishop, Pattern Recognition and Machine Learning"
+              ]
+            },
+            {
+              "title": "Knowledge Engineering",
+              "hasSyllabus": true,
+              "modules": [
+                {
+                  "moduleNumber": 1,
+                  "title": "Reasoning Under Uncertainty",
+                  "units": [
+                    "Understanding the world through evidence-based reasoning - evidence, data, information, fact, knowledge",
+                    "Abductive reasoning, Probabilistic reasoning - enumerative probabilities, subjective Bayesian view of probability",
+                    "Belief functions, Baconian probability, fuzzy probability",
+                    "Evidence-based reasoning, AI - intelligent agents, mixed-initiative reasoning",
+                    "Knowledge engineering - an ontology of problem-solving tasks, building knowledge-based agents"
+                  ]
+                },
+                {
+                  "moduleNumber": 2,
+                  "title": "Methodologies and Tools for Agent Design and Development",
+                  "units": [
+                    "A conventional design and development scenario",
+                    "Development tools and reusable ontologies",
+                    "Agent design and development using learning technology",
+                    "Problem solving through analysis and synthesis",
+                    "Inquiry-driven synthesis for evidence-based reasoning",
+                    "Evidence-based assessment, believability assessment"
+                  ]
+                },
+                {
+                  "moduleNumber": 3,
+                  "title": "Ontologies",
+                  "units": [
+                    "What is an ontology - concepts and instances, generalization hierarchies",
+                    "Object features, defining features, representation of n-ary features",
+                    "Transitivity, inheritance, ontology matching",
+                    "Ontology design and development methodology - steps in ontology development, domain understanding, concept elicitation, modeling-based ontology specification"
+                  ]
+                },
+                {
+                  "moduleNumber": 4,
+                  "title": "Reasoning with Ontologies and Rules",
+                  "units": [
+                    "Production system architecture",
+                    "Complex ontology-based concepts",
+                    "Reduction and synthesis rules and the inference engine, evidence-based hypotheses analysis, rule for ontology matching",
+                    "Partially learned knowledge, reasoning with partially learned knowledge"
+                  ]
+                },
+                {
+                  "moduleNumber": 5,
+                  "title": "Open Ended Module",
+                  "units": [
+                    "Learning for knowledge-based agents - generalization and specialization rules",
+                    "Types of generalizations and specializations",
+                    "Analogy-based generalization"
+                  ]
+                }
+              ],
+              "references": [
+                "Gheorghe Tecuci, Dorin Marcu, Mihai Boicu, David A. Schum, Knowledge Engineering",
+                "Stuart Russell and Peter Norvig, Artificial Intelligence: A Modern Approach",
+                "Ronald J. Brachman and Hector J. Levesque, Knowledge Representation and Reasoning"
+              ]
+            }
+          ]
+        },
+        {
+          "groupName": "Cloud Computing",
+          "courses": [
+            {
+              "title": "Cloud Computing",
+              "hasSyllabus": true,
+              "modules": [
+                {
+                  "moduleNumber": 1,
+                  "title": "Introduction to Cloud Computing",
+                  "units": [
+                    "Cloud computing in a glance",
+                    "Historical context and evolution",
+                    "Building cloud computing environments - cloud components",
+                    "Desired features of cloud",
+                    "Advantages of cloud"
+                  ]
+                },
+                {
+                  "moduleNumber": 2,
+                  "title": "Cloud Computing Architecture",
+                  "units": [
+                    "Cloud reference model",
+                    "Types of cloud - private, public, hybrid, community",
+                    "Cloud service models - IaaS, PaaS, SaaS",
+                    "Open challenges"
+                  ]
+                },
+                {
+                  "moduleNumber": 3,
+                  "title": "Virtualization Technologies",
+                  "units": [
+                    "Virtual machine basics, Hypervisor",
+                    "Virtualisation structure, Implementation levels of virtualisation",
+                    "Virtualisation types - full, para, hardware virtualisation",
+                    "Virtualisation of CPU, memory",
+                    "Virtualisation of I/O devices"
+                  ]
+                },
+                {
+                  "moduleNumber": 4,
+                  "title": "Virtualisation Infrastructure and Dockers",
+                  "units": [
+                    "Desktop virtualisation, network virtualisation, storage virtualisation",
+                    "Containers vs virtual machines",
+                    "Basics of Dockers, Docker components",
+                    "Docker containers, Docker images and repositories"
+                  ]
+                },
+                {
+                  "moduleNumber": 5,
+                  "title": "Open Ended Module",
+                  "units": [
+                    "Cloud platforms in industry - Amazon Web Services (computation, storage, communication services)",
+                    "Google AppEngine (architecture and core concepts)",
+                    "Microsoft Azure (core concepts)"
+                  ]
+                }
+              ],
+              "references": [
+                "Rajkumar Buyya, Mastering Cloud Computing",
+                "Rajkumar Buyya, James Broberg, Andrzej Goscinski, Cloud Computing: Principles and Paradigms",
+                "Thomas Erl, Cloud Computing: Concepts, Technology and Architecture",
+                "William Voorsluys, James Broberg, Rajkumar Buyya, Introduction to Cloud Computing",
+                "Arshdeep Bahga and Vijay Madisetti, Cloud Computing: A Hands-On Approach"
+              ]
+            },
+            {
+              "title": "Security and Privacy in Cloud",
+              "hasSyllabus": true,
+              "modules": [
+                {
+                  "moduleNumber": 1,
+                  "title": "Fundamentals of Security in Cloud",
+                  "units": [
+                    "Overview of cloud security - security services: confidentiality, integrity, authentication, non-repudiation, access control",
+                    "Basics of cryptography, Conventional and public key cryptography",
+                    "Hash functions, Authentications, Digital signature"
+                  ]
+                },
+                {
+                  "moduleNumber": 2,
+                  "title": "Security Design and Architecture for Cloud",
+                  "units": [
+                    "Security design principles for cloud computing - comprehensive data protection, end-to-end access control",
+                    "Common attack vectors and threats",
+                    "Network and storage - secure isolation strategies, virtualisation strategies, inter-tenant network segmentation strategies, data protection strategies",
+                    "Data retention, detection and archiving procedures for tenant data",
+                    "Encryption, redaction, tokenisation, obfuscation, PKI and key"
+                  ]
+                },
+                {
+                  "moduleNumber": 3,
+                  "title": "Access Control and Identity Management",
+                  "units": [
+                    "Access control requirements for cloud infrastructure - user identification, authentication, authorization",
+                    "Role-based access control - multi-factor authentication, single sign-on",
+                    "Identity providers and service consumers",
+                    "Storage and network access control options - OS hardening and minimization",
+                    "Intruder detection and prevention"
+                  ]
+                },
+                {
+                  "moduleNumber": 4,
+                  "title": "Cloud Security Design Patterns",
+                  "units": [
+                    "Introduction to design patterns",
+                    "Cloud bursting",
+                    "Geo-tagging",
+                    "Secure cloud interfaces",
+                    "Cloud resource access control"
+                  ]
+                },
+                {
+                  "moduleNumber": 5,
+                  "title": "Open Ended Module",
+                  "units": [
+                    "Infrastructure security - network level, host level, application level",
+                    "Security management in the cloud",
+                    "Audit and compliance"
+                  ]
+                }
+              ],
+              "references": [
+                "Tim Mather, Subra Kumaraswamy, and Shahed Latif, Cloud Security and Privacy: An Enterprise Perspective on Risks and Compliance",
+                "Rajkumar Buyya, James Broberg, Andrzej M. Goscinski, Cloud Computing: Principles and Paradigms, Wiley Publications"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+  "title": "Introduction to Digital Marketing",
+  "type": "SEC",
+  "hasSyllabus": true,
+  "modules": [
+    {
+      "moduleNumber": 1,
+      "title": "Digital Marketing Basics",
+      "units": [
+        "Overview of digital marketing",
+        "Importance of digital marketing for businesses",
+        "Introduction to key digital marketing channels (SEO, social media, email marketing)",
+        "Basics of creating a digital marketing strategy"
+      ]
+    },
+    {
+      "moduleNumber": 2,
+      "title": "Content Marketing and Social Media",
+      "units": [
+        "Content Marketing Fundamentals",
+        "Content Strategy Development",
+        "Content Creation for Different Platforms",
+        "Introduction to Social Media Marketing and Keyword Optimization",
+        "Social Media Strategy and Community Management"
+      ]
+    },
+    {
+      "moduleNumber": 3,
+      "title": "Search Engine Optimization (SEO) and Paid Advertising",
+      "units": [
+        "Introduction to Search Engine Optimization",
+        "On-page and Off-page SEO Techniques",
+        "Search Engine Marketing (SEM) Fundamentals",
+        "Pay-Per-Click (PPC) Advertising with Google Ads",
+        "Social Media Advertising Platforms"
+      ]
+    },
+    {
+      "moduleNumber": 4,
+      "title": "Web Analytics and Emerging Trends",
+      "units": [
+        "Introduction to Web Analytics and Key Metrics",
+        "Using Analytics Tools for Data-Driven Decision Making",
+        "Conversion Tracking and Optimization",
+        "Emerging Trends in Digital Marketing",
+        "The Future of Marketing"
+      ]
+    },
+    {
+      "moduleNumber": 5,
+      "title": "Open Ended Module",
+      "units": [
+        "Social Media Marketing - Social media Channels",
+        "Leveraging social media for brand conversions and buzz",
+        "Recent trends in digital marketing",
+        "Demonstrate how to use Google Webmasters Indexing using API"
+      ]
+    }
+  ],
+  "references": [
+    "Ryan DeWald, Digital Marketing for Dummies",
+    "Philip Kotler, Hermawan Kartajaya, Iwan Setiawan, Marketing 4.0: Moving from Traditional to Digital",
+    "D. Ryan, Understanding Digital Marketing: Marketing Strategies for Engaging the Digital Generation, Kogan Page Limited, 2014",
+    "Satinder Kumar, Supereet Kaur, Digital Marketing, Taxmann's",
+    "Robert Hill, Social Media Marketing 2024 - Mastering New Trends and Strategies for Online Success"
+  ]
+}
+  ]
+},
+
+{
+  "semesterNumber": 6,
+  "courses": [
+    {
+      "code": "CSC6CJ304",
+      "title": "Digital Electronics and Computer Architecture",
+      "type": "Major",
+      "hasSyllabus": true,
+      "modules": [
+        {
+          "moduleNumber": 1,
+          "title": "Number Systems and Boolean Algebra",
+          "units": [
+            "Binary arithmetic - Addition, Subtraction, Concepts of 1's and 2's complement, 1's and 2's complement addition",
+            "Logic Gates - AND, OR, NOT, NOR, NAND, XOR, XNOR, Universal Property of NAND and NOR gates",
+            "Boolean algebra - Boolean operations, laws and rules, Demorgan's theorem",
+            "Boolean Expression Simplification using K Map up to 4 variable"
+          ]
+        },
+        {
+          "moduleNumber": 2,
+          "title": "Combinational and Sequential Logic Circuits",
+          "units": [
+            "Combinational Circuits - Half Adder, Full Adder, Ripple Carry Adder",
+            "Combinational Circuits - Encoder and Decoder (Basic Circuit Only)",
+            "Combinational Circuits - Multiplexer and Demultiplexer (Basic Circuit Only)",
+            "Concepts of Latches and Flip Flops, Types of Flip Flops (SR, D, JK, T) - Truth Table and Circuit",
+            "Sequential Circuits - Synchronous and Asynchronous Counters",
+            "Johnsons and Ring counter, Shift Registers"
+          ]
+        },
+        {
+          "moduleNumber": 3,
+          "title": "Basic Computer Organization and Micro Programmed Control",
+          "units": [
+            "Instruction codes, Registers and Common Bus system",
+            "Computer Instructions",
+            "Timing and Control - Concepts of hardwired and microprogrammed control",
+            "Instruction Cycle",
+            "Microprogrammed Control - Control memory and Address Sequencing",
+            "Micro Instruction Format and Symbolic Micro Instruction"
+          ]
+        },
+        {
+          "moduleNumber": 4,
+          "title": "Processor, Memory and I/O Organization",
+          "units": [
+            "Processor Organisation - General Register organization and stack organization, Instruction formats and addressing modes",
+            "Processor Organisation - RISC vs CISC, Parallel Processing",
+            "Pipelining - General Considerations, Arithmetic Pipeline, Instruction Pipeline",
+            "Memory Organisation - Memory Hierarchy, Main Memory",
+            "Associative Memory, Cache Memory Mapping",
+            "IO Organisation - Modes of transfer: programmed IO, Interrupt initiated IO, DMA (Concepts Only)"
+          ]
+        },
+        {
+          "moduleNumber": 5,
+          "title": "Open Ended Module - Computer Arithmetic and Types of Instruction",
+          "units": [
+            "Computer Arithmetic - Addition and Subtraction, Multiplication Algorithms, Division Algorithms",
+            "Examples for Memory Reference, Register Reference, Input Output Instructions, Data Transfer Instructions, Data Manipulation Instructions, Arithmetic Instructions, Logical and Bit Manipulation Instructions, Shift Instructions, Program Control Instruction, Conditional Branch Instructions",
+            "Subroutine Call and Return"
+          ]
+        }
+      ],
+      "references": [
+        "Digital Fundamentals, Thomas L. Floyd",
+        "Computer System Architecture, M. Morris Mano",
+        "Computer Organization, Carl Hamacher, Zvonko Vranesic"
+      ]
+    },
+    {
+      "code": "CSC6CJ305",
+      "title": "Principles of Operating Systems",
+      "type": "Major",
+      "hasSyllabus": true,
+      "modules": [
+        {
+          "moduleNumber": 1,
+          "title": "Introduction to Operating Systems and Process Management",
+          "units": [
+            "Operating System - History, Types, Objectives and Functions",
+            "Process Concepts - Process States, Process Control Block",
+            "Types of Process Schedulers and Operations on Process",
+            "Co operating Processes",
+            "Inter Process Communication"
+          ]
+        },
+        {
+          "moduleNumber": 2,
+          "title": "CPU Scheduling, Process Synchronisation and Deadlocks",
+          "units": [
+            "Basic Scheduling Concepts, Scheduling Criteria",
+            "CPU Scheduling Algorithms",
+            "Process Synchronisation - Critical Section",
+            "Semaphores",
+            "Classical Problems of Synchronisation - Reader Writer, Dining Philosopher",
+            "Introduction to Deadlock - Necessary Conditions, Resource Allocation Graph",
+            "Handling Deadlocks - Prevention, Avoidance, Detection and Recovery"
+          ]
+        },
+        {
+          "moduleNumber": 3,
+          "title": "Memory Management Techniques",
+          "units": [
+            "Basic Concepts - Physical vs Logical Address, Continuous Memory Allocation",
+            "Fragmentation Problem and Solutions",
+            "Non contiguous Memory Allocation - Paging",
+            "Non contiguous Memory Allocation - Segmentation, Segmentation with Paging",
+            "Virtual Memory Concepts - Demand Paging and Page Replacement Algorithms, Thrashing"
+          ]
+        },
+        {
+          "moduleNumber": 4,
+          "title": "Linux Shell Programming",
+          "units": [
+            "Introduction - Types of Linux Shells, File Directory and File Management Commands: ls, cd, pwd, mkdir, rm, cp, mv, chmod, touch",
+            "Input/Output Commands - read, echo, Text Processing Commands - grep, cat",
+            "Piping and Redirection operators, Arithmetic, Logical and Relational Operator",
+            "Iterative and Conditional Commands - if, while, for, break, continue, case",
+            "Arrays and functions",
+            "Command line arguments, Network commands - ipconfig, ping, date and time commands, Informative commands - random, w, ps, free, uptime"
+          ]
+        },
+        {
+          "moduleNumber": 5,
+          "title": "Practical Applications using Linux Shell Programming",
+          "units": [
+            "Shell script to find roots of a quadratic equation",
+            "Menu driven program for file management (creation, display content, remove, write content)",
+            "Shell script to count lines, words and characters of an input file",
+            "Shell script to find average of numbers entered as command line arguments",
+            "Shell script to copy contents of one file to another using command line arguments",
+            "Shell script to check network connectivity",
+            "Shell script to analyze a log file, extracting error counts, warning messages using grep",
+            "Shell script to display date/time, user accounts, logged-in users with login time",
+            "Number guessing game using random function",
+            "Shell script to display system details (users, processes, memory usage, running time)",
+            "Shell script to implement and examine First Come First Serve CPU Scheduling algorithm",
+            "Shell script program to implement Inter Process Communication"
+          ]
+        }
+      ],
+      "references": [
+        "Silberschatz, Galvin and Gagne, Operating System Concepts, John Willey and Sons",
+        "William Stallings, Operating Systems, Internals and Design Principles, PHI"
+      ]
+    },
+    {
+      "code": "CSC6CJ306",
+      "title": "Introduction to Artificial Intelligence and Machine Learning",
+      "type": "Major",
+      "hasSyllabus": true,
+      "modules": [
+        {
+          "moduleNumber": 1,
+          "title": "Introduction to Artificial Intelligence and Problem Solving and Searching",
+          "units": [
+            "Introduction to AI - AI problems, AI Techniques",
+            "Various AI Domains (Introduction only)",
+            "Problem Solving Techniques - Search Algorithms, Knowledge representation and reasoning, constraint satisfaction problems, Game playing, Machine learning, Simulated Annealing (Concepts only)",
+            "Uninformed search algorithms (breadth-first, depth-first)",
+            "Informed search algorithms (A*, heuristic search - Generate and Test, Hill Climbing, Best First Search)"
+          ]
+        },
+        {
+          "moduleNumber": 2,
+          "title": "Knowledge Representation and Reasoning",
+          "units": [
+            "Knowledge representation using Propositional and Predicate Logic",
+            "Semantic Networks and Frames",
+            "Rule based system and Introduction to Expert System (Concepts only)",
+            "Reasoning - Forward vs Backward reasoning and logics for non-monotonic Reasoning"
+          ]
+        },
+        {
+          "moduleNumber": 3,
+          "title": "Introduction to Neural Networks",
+          "units": [
+            "Introduction to Artificial Neural Network",
+            "Understanding Brain and Perceptron Model",
+            "Single Layer Perceptron Model and Learning in Single layer Perceptron Model",
+            "Multi-Layer Perceptron Model and Learning in Multi-layer Perceptron Model",
+            "Introduction to python packages - keras and sklearn"
+          ]
+        },
+        {
+          "moduleNumber": 4,
+          "title": "Machine Learning Fundamentals",
+          "units": [
+            "Introduction to Machine learning - Applications of Machine Learning",
+            "Supervised Machine learning - Classification and regression algorithms (Introduction: Linear Regression, Decision tree)",
+            "Unsupervised Machine Learning - Clustering and Dimensionality Reduction (Introduction: K means Clustering, PCA)",
+            "Reinforcement Learning - Elements of Reinforcement Learning",
+            "Feature Engineering and Feature Selection",
+            "Building a classification model by training with data",
+            "Classification model evaluation - Introduction to confusion matrix",
+            "Practical implementation to set up a machine learning model"
+          ]
+        },
+        {
+          "moduleNumber": 5,
+          "title": "Hands-on AI and ML using Python",
+          "units": [
+            "Search algorithms - BFS, DFS",
+            "Neural Network - Building a single layer perceptron using Keras",
+            "Multi-layer Neural Network - Setting up a multi-layer perceptron model",
+            "Supervised machine learning - Linear regression, Decision tree",
+            "Unsupervised machine learning - K means clustering, PCA",
+            "Feature Engineering - Feature selection from a dataset",
+            "Case study - AI tools / Use of AI in any movie",
+            "Implementation of Comparison of any two machine learning algorithms on a dataset"
+          ]
+        }
+      ],
+      "references": [
+        "Elaine Rich, Kevin Knight, Shivsankar B Nair, Artificial Intelligence, Third Edition, Tata McGraw Hill Publisher",
+        "Tom M. Mitchell, Machine Learning, McGraw-Hill, 1st Ed.",
+        "Ethem Alpaydin, Introduction to Machine Learning, 3rd Edition, PHI"
+      ]
+    },
+    {
+      "type": "ElectiveGroups",
+      "title": "Choose 2 Electives (Same Specialization Group as Semester 5)",
+      "groups": [
+        {
+          "groupName": "Data Science",
+          "courses": [
+            {
+              "title": "Introduction to Data Warehousing and Big Data",
+              "hasSyllabus": true,
+              "modules": [
+                {
+                  "moduleNumber": 1,
+                  "title": "Introduction to Data Warehousing",
+                  "units": [
+                    "Overview of databases and need for normalisation, databases vs data warehouse",
+                    "Introduction to data warehousing, need for it",
+                    "Architecture of data warehousing",
+                    "Data marts vs data lakes"
+                  ]
+                },
+                {
+                  "moduleNumber": 2,
+                  "title": "Concepts and Techniques in Data Warehousing",
+                  "units": [
+                    "Data warehouse schema - stars, snowflakes, fact constellations",
+                    "OLAP definitions, difference between OLAP and OLTP",
+                    "Dimensional analysis - cubes",
+                    "Drill-down and roll-up, slice and dice, rotation",
+                    "OLAP models, ROLAP versus MOLAP"
+                  ]
+                },
+                {
+                  "moduleNumber": 3,
+                  "title": "Big Data Technology",
+                  "units": [
+                    "Fundamentals of Big Data, 3V's, structured/unstructured data and sources, integrating data types",
+                    "Big Data Stack layers 1-4, big data analytics and applications",
+                    "Role of distributed computing and virtualization in big data",
+                    "Hypervisor and implementing virtualizations",
+                    "Cloud in big data, cloud deployment models",
+                    "Cloud delivery models, advantages of cloud, Cloud providers for big data"
+                  ]
+                },
+                {
+                  "moduleNumber": 4,
+                  "title": "Big Data Management",
+                  "units": [
+                    "Fundamentals of MapReduce - map and reduce functions",
+                    "Putting map and reduce together",
+                    "Hadoop - name nodes, data nodes, Hadoop MapReduce",
+                    "Hadoop ecosystem - Yarn, HBase, Hive, interactive tools - Pig, Pig Latin, SQOOP, ZooKeeper",
+                    "Big data analytics - basic, advanced, operationalized"
+                  ]
+                },
+                {
+                  "moduleNumber": 5,
+                  "title": "Open Ended Module",
+                  "units": [
+                    "Hands-on data and data warehousing - practical applications, case study, course project",
+                    "Data warehousing case studies",
+                    "Case studies on big data analytics and big data solutions in the real world",
+                    "Assignments on security in big data environments"
+                  ]
+                }
+              ],
+              "references": [
+                "Cathy O'Neil and Rachel Schutt, Doing Data Science: Straight Talk from the Frontline, O'Reilly Media, 2013",
+                "Jiawei Han et al., Data Mining: Concepts and Techniques, Elsevier Science, 2011",
+                "Chirag Shah, A Hands-On Introduction to Data Science, Cambridge University Press, 2020",
+                "Rohan Chopra et al., Data Science with Python, Packt Publishing, 2019"
+              ]
+            },
+            {
+              "title": "Advanced Python for Data Science",
+              "hasSyllabus": true,
+              "modules": [
+                {
+                  "moduleNumber": 1,
+                  "title": "Arrays, Matrix Manipulation using NumPy",
+                  "units": [
+                    "Array creation, sorting, concatenating",
+                    "Shape and size of an array, basic arithmetic operations, broadcasting",
+                    "Aggregate functions, unique and count operations",
+                    "Matrices using NumPy",
+                    "Transpose, reverse, flatten, ravel"
+                  ]
+                },
+                {
+                  "moduleNumber": 2,
+                  "title": "Data Analysis and Manipulation using Pandas",
+                  "units": [
+                    "Series - constructing from an array, explicitly defined indices, dictionary",
+                    "DataFrame - constructing from arrays/dictionaries/structured arrays/series, indexing",
+                    "Arithmetic and binary operations on DataFrame",
+                    "Broadcasting operations",
+                    "Universal functions, melt() and pivot()"
+                  ]
+                },
+                {
+                  "moduleNumber": 3,
+                  "title": "Other Python Packages for Data Science",
+                  "units": [
+                    "Scipy, Scikit-learn, PyTorch, Seaborn, Scrapy, Beautiful Soup",
+                    "Python data operations - importing/exporting data, data cleansing",
+                    "Processing CSV, JSON, XLS data",
+                    "Data analysis - measuring central tendency, variance, correlation"
+                  ]
+                },
+                {
+                  "moduleNumber": 4,
+                  "title": "TensorFlow Fundamentals",
+                  "units": [
+                    "Tensors, creation of tensors and random tensors, tensors from Normal/Poisson distribution, set_seed()",
+                    "Tensor attributes - size, rank, reshaping",
+                    "Tensor arithmetic, relational, logical operations, shuffle()",
+                    "Reduce operations dimension-wise, Ragged tensors, TensorArray, dynamic arrays",
+                    "unique(), fill(), concat(), gather(), ones(), ones_like(), zeros(), eye(), range(), repeat(), reverse(), roll(), slice(), sort(), split(), squeeze(), tile(), stack(), unstack(), tensordot()"
+                  ]
+                },
+                {
+                  "moduleNumber": 5,
+                  "title": "Open Ended Module",
+                  "units": [
+                    "Use Pandas and NumPy to process/analyze CSV, Excel, or JSON data",
+                    "Create compelling visual insights using Matplotlib, Seaborn, or Plotly",
+                    "Case studies with TensorFlow"
+                  ]
+                }
+              ],
+              "references": [
+                "Jake VanderPlas, Python Data Science Handbook, O'Reilly Media, 2016",
+                "Jesus Rogel-Salazar, Data Science and Analytics with Python, CRC Press, 2018",
+                "numpy.org/doc/",
+                "pandas.pydata.org/docs/",
+                "tensorflow.org/guide"
+              ]
+            }
+          ]
+        },
+        {
+          "groupName": "AI and ML",
+          "courses": [
+            {
+              "title": "Soft Computing",
+              "hasSyllabus": true,
+              "modules": [
+                {
+                  "moduleNumber": 1,
+                  "title": "Introduction to Soft Computing",
+                  "units": [
+                    "Overview of soft computing, hard computing, hybrid computing",
+                    "Areas and applications of soft computing",
+                    "Basic tools - fuzzy logic, neural networks, evolutionary computing",
+                    "Introduction to fuzzy logic, neural networks, genetic algorithm, hybrid systems (concepts only)"
+                  ]
+                },
+                {
+                  "moduleNumber": 2,
+                  "title": "Introduction to Fuzzy Logic",
+                  "units": [
+                    "Introduction to fuzzy logic",
+                    "Fuzzy sets and crisp sets",
+                    "Fuzzy relations and crisp relations",
+                    "Tolerance and equivalence relations",
+                    "Fuzzy membership functions",
+                    "Fuzzification and defuzzification"
+                  ]
+                },
+                {
+                  "moduleNumber": 3,
+                  "title": "Advanced Fuzzy Logic",
+                  "units": [
+                    "Fuzzy rules and fuzzy reasoning",
+                    "Fuzzy inference systems - Mamdani and Sugeno models",
+                    "Fuzzy control systems",
+                    "Fuzzy clustering (concepts only)",
+                    "Fuzzy neural networks (concepts only)"
+                  ]
+                },
+                {
+                  "moduleNumber": 4,
+                  "title": "Genetic Algorithm",
+                  "units": [
+                    "Introduction to genetic algorithm",
+                    "Operators - coding, selection, crossover, mutation",
+                    "Stopping condition for genetic algorithm flow",
+                    "Constraints in genetic algorithm",
+                    "Classification of genetic algorithm",
+                    "Genetic programming (concepts)"
+                  ]
+                },
+                {
+                  "moduleNumber": 5,
+                  "title": "Open Ended Module",
+                  "units": [
+                    "Understand different optimization techniques used",
+                    "Explore real-life applications of soft computing techniques",
+                    "Discuss hybrid soft computing techniques"
+                  ]
+                }
+              ],
+              "references": [
+                "S.N. Sivanandam and S.N. Deepa, Principles of Soft Computing, Wiley India Pvt Ltd",
+                "D.K. Pratihar, Soft Computing: Fundamentals and Applications, Alpha Science International Ltd"
+              ]
+            },
+            {
+              "title": "Deep Learning",
+              "hasSyllabus": true,
+              "modules": [
+                {
+                  "moduleNumber": 1,
+                  "title": "Machine Learning Basics",
+                  "units": [
+                    "Learning algorithms - supervised learning (regression, classification), unsupervised learning, reinforcement learning (introduction only)",
+                    "Terms - capacity, overfitting/underfitting, hyperparameters and validation sets, estimators, bias and variance",
+                    "Maximum likelihood estimation, Bayesian statistics, stochastic gradient descent",
+                    "Building a machine learning algorithm, Challenges motivating deep learning"
+                  ]
+                },
+                {
+                  "moduleNumber": 2,
+                  "title": "Optimisation and Neural Networks",
+                  "units": [
+                    "Neural networks - perceptron, gradient descent solution for perceptron, multilayer perceptron",
+                    "Activation functions - sigmoid, softmax, ReLU, LeakyReLU, ERELU",
+                    "Chain rule, backpropagation algorithm, Gradient-based learning",
+                    "Introduction to optimization - gradient-based optimization, linear least squares, stochastic gradient descent",
+                    "Regularisation techniques - dropout, batch normalisation, weight regularisation"
+                  ]
+                },
+                {
+                  "moduleNumber": 3,
+                  "title": "Convolutional Neural Network",
+                  "units": [
+                    "Convolutional neural networks - convolution operation, motivation",
+                    "Pooling, Variants of convolution functions",
+                    "Structured outputs, data types",
+                    "CNN architecture - AlexNet, VGG16"
+                  ]
+                },
+                {
+                  "moduleNumber": 4,
+                  "title": "Deep Learning Architectures",
+                  "units": [
+                    "Sequence modeling - recurrent and recursive nets, basics of recurrent neural networks",
+                    "Encoder-decoder sequence to sequence architectures",
+                    "Deep recurrent networks, recursive neural networks",
+                    "The long short-term memory (LSTM), GRU",
+                    "Basics of transfer learning techniques (concept only)"
+                  ]
+                },
+                {
+                  "moduleNumber": 5,
+                  "title": "Open Ended Module",
+                  "units": [
+                    "Master basics of mathematics required for ML/deep learning - linear algebra concepts only",
+                    "Probability awareness - random variable, probability distributions, concepts only",
+                    "Advanced topics - transfer learning, autoencoders, adversarial training, recent developments, concepts only"
+                  ]
+                }
+              ],
+              "references": [
+                "Ian Goodfellow, Yoshua Bengio, and Aaron Courville, Deep Learning",
+                "Aston Zhang, Zachary C. Lipton, Mu Li, and Alexander J. Smola, Dive into Deep Learning, August 2019",
+                "Charu C. Aggarwal, Neural Networks and Deep Learning: A Textbook, Springer, 1st edition, 2018",
+                "Aurelien Geron, Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow"
+              ]
+            }
+          ]
+        },
+        {
+          "groupName": "Cloud Computing",
+          "courses": [
+            {
+              "title": "Storage Technologies",
+              "hasSyllabus": true,
+              "modules": [
+                {
+                  "moduleNumber": 1,
+                  "title": "Storage System",
+                  "units": [
+                    "Introduction to information storage - information storage, evolution of storage architecture",
+                    "Data center infrastructure and characteristics",
+                    "Third platform technologies - cloud storage and its characteristics",
+                    "Cloud services and deployment models",
+                    "Storage architectures - Direct-Attached Storage (DAS), Network-Attached Storage (NAS), Storage Area Network (SAN), cloud storage architectures (introduction only)"
+                  ]
+                },
+                {
+                  "moduleNumber": 2,
+                  "title": "Intelligent Storage Systems and RAID",
+                  "units": [
+                    "RAID implementation methods, RAID array components, RAID techniques",
+                    "RAID levels, RAID impact on disk performance",
+                    "RAID comparison",
+                    "Components of an intelligent storage system",
+                    "Storage provisioning, Types of intelligent storage systems"
+                  ]
+                },
+                {
+                  "moduleNumber": 3,
+                  "title": "Storage Networking Technologies - Fibre Channel SAN",
+                  "units": [
+                    "Block-based storage system, file-based storage system, object-oriented based storage system (introduction)",
+                    "Fibre Channel Storage Area Networks - components of FC SAN",
+                    "Fibre Channel architecture, Fabric services",
+                    "FC SAN topologies",
+                    "Virtualization in SAN"
+                  ]
+                },
+                {
+                  "moduleNumber": 4,
+                  "title": "Backup and Archive",
+                  "units": [
+                    "Backup purpose, backup considerations, backup granularity",
+                    "Recovery considerations, backup methods",
+                    "Backup architecture, backup topologies",
+                    "Backup and restore operations"
+                  ]
+                },
+                {
+                  "moduleNumber": 5,
+                  "title": "Open Ended Module",
+                  "units": [
+                    "Storage security domains",
+                    "Security implementations in storage networking",
+                    "Securing storage infrastructure in virtualized and cloud environments",
+                    "Storage infrastructure management activities"
+                  ]
+                }
+              ],
+              "references": [
+                "Information Storage and Management: Storing, Managing, and Protecting Digital Information in Classic, Virtualized, and Cloud Environments, 2nd Edition, Wiley Publications"
+              ]
+            },
+            {
+              "title": "Virtualization",
+              "hasSyllabus": true,
+              "modules": [
+                {
+                  "moduleNumber": 1,
+                  "title": "Introduction to Virtualisation",
+                  "units": [
+                    "Virtualization and computing - need for virtualisation",
+                    "Cost, administration, Fast deployment, reduced infrastructure cost, Limitations",
+                    "Types of hardware virtualization - full virtualisation, partial virtualization, paravirtualisation",
+                    "Types of hypervisors"
+                  ]
+                },
+                {
+                  "moduleNumber": 2,
+                  "title": "Server and Desktop Virtualization",
+                  "units": [
+                    "Virtual machine basics, Types of virtual machines",
+                    "Understanding server virtualisation - types of server virtualization",
+                    "Business cases for server virtualization, Uses of virtual server consolidation",
+                    "Selecting server virtualisation platform",
+                    "Desktop virtualisation - types of desktop virtualization"
+                  ]
+                },
+                {
+                  "moduleNumber": 3,
+                  "title": "Network Virtualisation",
+                  "units": [
+                    "Introduction to network virtualisation",
+                    "Advantages, functions",
+                    "Tools for network virtualization",
+                    "VLAN-WAN architecture, WAN virtualization"
+                  ]
+                },
+                {
+                  "moduleNumber": 4,
+                  "title": "Storage Virtualisation",
+                  "units": [
+                    "Introduction to memory virtualization",
+                    "Types of storage virtualization",
+                    "Risk of storage virtualization",
+                    "SAN-NAS-RAID"
+                  ]
+                },
+                {
+                  "moduleNumber": 5,
+                  "title": "Open Ended Module",
+                  "units": [
+                    "Virtualization tools (any 3) - VMWare-Amazon AWS",
+                    "Microsoft HyperV",
+                    "Oracle VM VirtualBox",
+                    "IBM PowerVM",
+                    "Google Virtualization"
+                  ]
+                }
+              ],
+              "references": [
+                "Anthony T Velte, Toby T Velte, Robert Elsenpeter, Cloud Computing a Practical Approach, Tata McGraw Hill",
+                "Chris Wolf, Eric M Halter, Virtualization from Desktop to the Enterprise"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Project Implementation",
+      "type": "SEC",
+      "hasSyllabus": false
+    }
+  ]
+}
+
+]
+}

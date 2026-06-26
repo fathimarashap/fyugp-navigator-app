@@ -1,0 +1,825 @@
+{
+  "pathways": [
+    {
+      "id": "regular",
+      "name": "Regular Honours",
+      "eligibility": "Open to all students who completed Semester 6, no CGPA condition.",
+      "structure": "3 Major courses + 3 Elective courses in Semester 8, totaling 24 credits."
+    },
+    {
+      "id": "project",
+      "name": "Honours with Project",
+      "eligibility": "Open to all students who completed Semester 6, no CGPA condition.",
+      "structure": "12-credit Project (240 hours minimum) + 3 Elective courses in Semester 8, totaling 24 credits."
+    },
+    {
+      "id": "research",
+      "name": "Honours with Research",
+      "eligibility": "Requires CGPA 7.5 and above (75% marks) cumulatively in the first six semesters.",
+      "structure": "Mandatory 12-credit Research Project (360 hours minimum) + 2 Elective courses, or 1 Elective plus Research Methodology, totaling 24 credits."
+    }
+  ],
+  "semester7": {
+    "semesterNumber": 7,
+    "totalCredits": 20,
+    "note": "Same for all pathways - taken before pathway-specific Semester 8.",
+    "courses": [
+      {
+        "code": "CSC7CJ401",
+        "title": "Theory of Computation",
+        "type": "Major",
+        "hasSyllabus": true,
+        "modules": [
+          {"moduleNumber": 1, "title": "Finite Automata", "units": [
+            "Formal Language - Definition, Chomsky classification of Grammar, Language and Relation, Language and Automata",
+            "Finite Automata - DFA, NFA with and without epsilon-moves",
+            "Equivalence of DFA and NFA",
+            "Equivalence of NFA and epsilon-NFA",
+            "Mealy and Moore Models - Conversions"
+          ]},
+          {"moduleNumber": 2, "title": "Regular Language, Regular Expression", "units": [
+            "Regular Languages - Regular Expressions, Arden's Theorem",
+            "Conversion of Regular Expression to Finite Automata",
+            "Closure properties of Regular Languages",
+            "Pumping lemma for Regular Languages",
+            "Myhill-Nerode theorem"
+          ]},
+          {"moduleNumber": 3, "title": "Push Down Automata, Context Free Language", "units": [
+            "Pushdown Automata - Instantaneous Description, Transition Diagram",
+            "Deterministic and Non Deterministic PDA",
+            "Equivalence of PDAs and CFGs, Pumping lemma for CFLs",
+            "Closure properties of CFLs, Simplification of CFLs",
+            "Chomsky Normal Form (CNF) and Greibach Normal Form (GNF)",
+            "CYK algorithm for CFL membership"
+          ]},
+          {"moduleNumber": 4, "title": "Turing Machine, Undecidability", "units": [
+            "Closure properties of CFLs, Simplification of CFLs",
+            "Chomsky Normal Form (CNF) and Greibach Normal Form (GNF)",
+            "CYK algorithm for CFL membership",
+            "Church Turing hypothesis - Rice's theorem",
+            "Undecidability of Post's correspondence problem",
+            "The Class P and NP"
+          ]},
+          {"moduleNumber": 5, "title": "Open Ended Module - Application Level", "units": [
+            "Application of regular expressions in pattern matching and text processing",
+            "Analysis of context-free languages using pumping lemma and closure properties",
+            "Investigation of undecidability and un-solvability using the halting problem and Rice's theorem",
+            "Notion of tractability - The Class P and NP, NP completeness, NP-complete problems from other domains",
+            "Discussion of practical implications and applications of complexity theory"
+          ]}
+        ],
+        "references": [
+          "J.E. Hopcroft, R. Motwani, J.D. Ullman, Introduction to Automata Theory, Languages and Computations, Third Edition, Pearson Education, 2016",
+          "Theory of Computer Science - Automata, Languages and Computation - K.L.P. Mishra, N Chandrasekaran, PHI",
+          "Theory of Computation, Sachin Agrawal, Vikas Publishing House",
+          "Michael Sipser, Introduction to the Theory of Computation, Thomson Brokecole, 3rd Edition, 2013",
+          "J. Martin, Introduction to Languages and the Theory of Computation, Third Edition, TMH, 2007",
+          "An Introduction to the Theory of Computer Science, Languages and Machines - Thomas A. Sudkamp, Third Edition, Pearson Education",
+          "An Introduction to Formal languages and Automata - Peter Linz"
+        ]
+      },
+      {
+        "code": "CSC7CJ402",
+        "title": "System Security",
+        "type": "Major",
+        "hasSyllabus": true,
+        "modules": [
+          {"moduleNumber": 1, "title": "Notion of Different Types of Securities", "units": [
+            "Information security, computer security, security goals, relation between security, confidentiality, integrity, availability and authorization, vulnerabilities, principles of adequate protection",
+            "Notions of operating security, database security, program security, network security attacks, threats, vulnerabilities and controls",
+            "The kind of problems - interception, interruption, modification, fabrication",
+            "Computer criminals - amateurs, crackers, career criminals",
+            "Methods of defense control, hardware controls, software controls, effectiveness of controls"
+          ]},
+          {"moduleNumber": 2, "title": "Program Security", "units": [
+            "Secure programs - fixing faults, unexpected behaviour, types of flaws",
+            "Non-malicious program errors - buffer overflows, incomplete mediation",
+            "Viruses and other malicious code - kinds of malicious code, how viruses attach, how viruses gain control, prevention",
+            "Control example - the brain virus, the internet worm, web bugs",
+            "Targeted malicious code - trapdoors, Salami attack",
+            "Controls against program threats - development controls, peer reviews, hazard analysis"
+          ]},
+          {"moduleNumber": 3, "title": "Operating System Security", "units": [
+            "Protected objects and methods of protection - memory address protection, fence, relocation, base/bounds registers, tagged architecture, segmentation, paging",
+            "Control of access to general objects - directory, access control list",
+            "File protection mechanism - basic forms of protection, single permissions",
+            "Authentication - authentication basics, password, authentication process challenge-response, biometrics",
+            "Trusted operating systems - security policies for operating systems",
+            "Models of security - requirement of security systems, multilevel security, access security, limitations of security systems"
+          ]},
+          {"moduleNumber": 4, "title": "Database Security", "units": [
+            "Security requirements - integrity, confidentiality and availability of database",
+            "Reliability and integrity of database",
+            "Sensitive data, interface",
+            "Multilevel database",
+            "Proposals for multilevel database security"
+          ]},
+          {"moduleNumber": 5, "title": "Open Ended Module", "units": [
+            "Case Study: Administrating security",
+            "Security planning - Contents of a security planning, team members, commitment to a security plan, business continuity plans",
+            "Risk analysis - the nature of risk, steps of risk analysis"
+          ]}
+        ],
+        "references": [
+          "C. P. Pfleeger and S. L. Pfleeger, Security in Computing, 4th Edition, Pearson India",
+          "Matt Bishop, Computer Security: Art and Science, 1st Edition, Pearson",
+          "William Stallings, Cryptography and Network Security: Principles and Practice, 6th Edition, Pearson India",
+          "Michael E. Whitman and Herbert J. Mattord, Principles of Information Security, 4th Edition, Cengage Learning India Pvt Ltd"
+        ]
+      },
+      {
+        "code": "CSC7CJ403",
+        "title": "Advanced Data Structures and Algorithms",
+        "type": "Major",
+        "hasSyllabus": true,
+        "modules": [
+          {"moduleNumber": 1, "title": "Introduction to Data Structures and Analysis of Quality of an Algorithm", "units": [
+            "Data structure - definition, types and operations, characteristics of data structures",
+            "Abstract Data Type (ADT) - algorithms - concepts, definition, objectives of algorithms",
+            "Quality of an algorithm - space complexity and time complexity",
+            "Growth of Functions - Asymptotic notations, Cost estimation - Big Oh, Big Omega, Little Oh, Little Omega and Theta notations",
+            "Algorithm Design - Introduction, Steps in developing algorithm, Methods of specifying an algorithm"
+          ]},
+          {"moduleNumber": 2, "title": "Basic Technique for Design of Efficient Algorithm", "units": [
+            "Brute Force approach (String pattern matching)",
+            "Divide-and-Conquer approach (Merge sort)",
+            "Branch-and-Bound technique (Knapsack problem)",
+            "Greedy approach (Kruskal's algorithm and Prim's Algorithm)",
+            "Dynamic Programming (Longest Common Subsequence)",
+            "Backtracking (Sum of subsets problem)"
+          ]},
+          {"moduleNumber": 3, "title": "Linked Lists - Operations and Implementations", "units": [
+            "Introduction to Singly Linked list and its operations",
+            "Circular Linked list and its operations",
+            "Doubly Linked list and its operations",
+            "Circular Doubly Linked list and its operations",
+            "Recursive lists, heterogeneous lists, deterministic skip lists - Creation and Searching"
+          ]},
+          {"moduleNumber": 4, "title": "Non-linear Data Structures", "units": [
+            "Binary search trees - traversals and operations on BST",
+            "AVL tree, Red Black Tree (concept only)",
+            "Balanced trees - M-way trees - B Tree (concepts only)",
+            "Graphs - representation of graphs",
+            "Graphs - operations, traversals and their implementation",
+            "Heap structures - Min-Max heaps, Deaps, leftist heaps, binomial heaps (concepts only), applications"
+          ]},
+          {"moduleNumber": 5, "title": "Practical Implementations of Data Structures", "units": [
+            "Implementation of linear linked list",
+            "Implementation of circular linked list",
+            "Implementation of doubly linked list",
+            "Implementation of BST operations",
+            "Implementation of Depth First Search using graph",
+            "Implementation of Breadth First Search using graph",
+            "Implementation of max heap and delete a node from it",
+            "Sort a set of data using Heap tree",
+            "Case Study/ Project"
+          ]}
+        ],
+        "references": [
+          "Alfred V. Aho, John E. Hopcroft and Jeffrey D. Ullman, Data Structures and Algorithms, Addison-Wesley",
+          "Horowitz E and Sahni S, Fundamentals of Data Structures, Computer Science Press",
+          "Ellis Horowitz, Sartaj Sahni and Susan Anderson-Freed, Fundamentals of Data Structures in C, Silicon Press",
+          "Thomas H Cormen, Charles E Leiserson, and Ronald L Rivest, Introduction to Algorithms, 3rd Edition, Prentice Hall of India",
+          "Alfred V. Aho, John E. Hopcroft and Jeffrey D. Ullman, The Design and Analysis of Computer Algorithms, 1st Edition, Addison Wesley"
+        ]
+      },
+      {
+        "code": "CSC7CJ404",
+        "title": "Blockchain Technology",
+        "type": "Major",
+        "hasSyllabus": true,
+        "modules": [
+          {"moduleNumber": 1, "title": "Fundamentals of Cryptography", "units": [
+            "Introduction to Cryptography, Symmetric cryptography - AES, Asymmetric cryptography - RSA, Elliptic curve cryptography",
+            "Digital signatures - RSA digital signature algorithms",
+            "Secure Hash Algorithms - SHA-256",
+            "Applications of cryptographic hash functions - Merkle trees",
+            "Distributed hash tables"
+          ]},
+          {"moduleNumber": 2, "title": "Fundamentals of Blockchain Technology", "units": [
+            "Blockchain - Definition, architecture, elements of blockchain, benefits and limitations",
+            "Types of blockchain",
+            "Consensus - definition, types, consensus in blockchain",
+            "Decentralization - Decentralization using blockchain",
+            "Methods of decentralization, Routes to decentralization",
+            "Blockchain and full ecosystem decentralization"
+          ]},
+          {"moduleNumber": 3, "title": "Consensus Algorithms and Bitcoin", "units": [
+            "Consensus Algorithms, Crash fault-tolerance (CFT) algorithms - Paxos, Raft, Byzantine fault tolerance (BFT) algorithms - PBFT",
+            "Proof of work (PoW), Proof of stake (PoS), Types of PoS",
+            "Bitcoin - Definition, Cryptographic keys - Private keys, public keys, addresses",
+            "Transactions - Lifecycle, Coinbase transactions, transaction validation, Blockchain - The genesis block",
+            "Mining - Tasks of miners, mining algorithm, hash rate",
+            "Wallets - Types of wallets"
+          ]},
+          {"moduleNumber": 4, "title": "Smart Contracts and Use Cases", "units": [
+            "Smart Contracts - Definition, Smart contract templates, Deploying smart contracts",
+            "Oracles, Types of oracles",
+            "Decentralization terminology - Decentralized applications, Decentralized Autonomous Organizations",
+            "Use cases of Blockchain technology - Government, Health care, Finance, Supply chain management",
+            "Blockchain and allied technologies - Blockchain and Cloud Computing, Blockchain and Artificial Intelligence"
+          ]},
+          {"moduleNumber": 5, "title": "Open Ended Module", "units": [
+            "Case Study: Blockchain Technology - Solidity language",
+            "Ethereum platform"
+          ]}
+        ],
+        "references": [
+          "Imran Bashir, Mastering Blockchain: A deep dive into distributed ledgers, consensus protocols, smart contracts, DApps, cryptocurrencies, Ethereum, and more, Packt Publishing, Third edition, 2020",
+          "Ritesh Modi, Solidity Programming Essentials, Packt Publishing, First edition, 2018",
+          "Kumar Saurabh, Ashutosh Saxena, Blockchain Technology: Concepts and Applications, First Edition, Wiley Publications, 2020",
+          "Chandramouli Subramanian, Asha A George, et al, Blockchain Technology, Universities Press (India) Pvt. Ltd, First edition, August 2020",
+          "Lorne Lantz, Daniel Cawrey, Mastering Blockchain: Unlocking the Power of Cryptocurrencies, Smart Contracts, and Decentralized Applications, O'Reilly Media, First edition, 2020",
+          "Andreas M. Antonopoulos, Gavin Wood, Mastering Ethereum: Building Smart Contracts and DApps, O'Reilly Media, First edition, 2018"
+        ]
+      },
+      {
+        "code": "CSC7CJ405",
+        "title": "Internet of Things",
+        "type": "Major",
+        "hasSyllabus": true,
+        "modules": [
+          {"moduleNumber": 1, "title": "Internet of Things: An Overview", "units": [
+            "Internet of Things (IoT) - Conceptual Framework, Architectural View",
+            "IoT Technology, IoT Sources, M2M Communication, Examples of IoT",
+            "Design Principles for Connected Devices - Introduction, IoT/M2M System Layers and Design Standardisation",
+            "Communication Technologies, Data Enrichment",
+            "Data Consolidation and Device Management at Gateway"
+          ]},
+          {"moduleNumber": 2, "title": "Internet Connectivity Principles", "units": [
+            "Internet Connectivity, Internet-based Communications, IP Addressing in the IoT",
+            "Media Access Control, Application Layer Protocols, HTTP, HTTPS, FTP",
+            "Web Communication protocols for Connected Devices",
+            "Message Communication Protocols for Connected Devices",
+            "Network using Gateway",
+            "SOAP, REST, HTTP RESTful and Web Sockets"
+          ]},
+          {"moduleNumber": 3, "title": "Sensors, Participatory Sensing, RFIDs, and Wireless Sensor Networks", "units": [
+            "Sensor Technology, Participatory Sensing",
+            "Industrial IoT, Automotive IoT",
+            "Actuators, Sensor Data Communication Protocols",
+            "RF Identification Technology, Wireless Sensor Networks Basics"
+          ]},
+          {"moduleNumber": 4, "title": "Basics of Embedded Computing", "units": [
+            "Introduction, Embedded Hardware Unit",
+            "Basics of Embedded Platforms for Prototyping - Arduino, Raspberry Pi",
+            "Basics of Embedded Platforms for Prototyping - Intel Galileo, Intel Edison, BeagleBone, mBed",
+            "Prototyping Embedded Device Software for IoT using Arduino",
+            "Understanding Cloud PaaS - Xively, Nimbits, IBM Bluemix, CISCO IoT, AWS IoT, TCS Connected AWS Platform",
+            "Basics of popular technologies - IEEE 802.15.4, Zigbee Specification, WiFi, 6LoWPAN, IPv6, LoRaWAN",
+            "IoT - Vulnerabilities, Security and Threats"
+          ]},
+          {"moduleNumber": 5, "title": "Practical Activities", "units": [
+            "Temperature and Humidity Monitoring System using sensors, Arduino/Raspberry Pi, and cloud visualization",
+            "Smart Home Automation using relay modules and MQTT protocol",
+            "Weather Station using BMP180/BME280 sensors with cloud logging",
+            "Smart Plant Monitoring System with soil moisture and light sensors",
+            "Home Security Camera System with Raspberry Pi and motion detection"
+          ]}
+        ],
+        "references": [
+          "Rajkamal, Internet of Things: Architecture and Design Principles, McGraw Hill (India) Private Limited",
+          "Arshadeep Bahga, Vijay Madisetti, Internet of Things: A hands-on approach, University Press, 2015",
+          "Dieter Uckelmann, Mark Harrison, Michahelles Florian (Ed.), Architecting the internet of things, Springer, 2011",
+          "Dr. Ovidiu Vermesan, Dr. Peter Friess, Internet of Things: Converging Technologies for Smart Environments and Integrated Ecosystems, River Publishers, 2013",
+          "C. Doukas, Building Internet of Things with the Arduino, Packt Publishing, 2016",
+          "Simon Monk, Programming Arduino: Getting Started with Sketches, McGraw Hill Publications"
+        ]
+      }
+    ]
+  },
+  "semester8": {
+    "majorCoursesRegular": [
+      {
+        "code": "CSC8CJ406",
+        "title": "Compiler Design",
+        "type": "Major",
+        "hasSyllabus": true,
+        "modules": [
+          {"moduleNumber": 1, "title": "Compilers and Lexical Analysis", "units": [
+            "Analysis of the source program - Analysis and synthesis phases",
+            "Phases of a compiler, The grouping of Phases",
+            "Compiler writing tools, Bootstrapping",
+            "Lexical Analysis - Parsing, Abstract stack machine, Role of Lexical Analyser",
+            "Input Buffering, Specification of Tokens, Recognition of Tokens"
+          ]},
+          {"moduleNumber": 2, "title": "Syntax Analysis", "units": [
+            "Role of the Syntax Analyser, Role of the Parser",
+            "Context-free grammars, Parse Tree and Derivations, Eliminating Ambiguity",
+            "Basic Parsing Approaches - Eliminating left recursion, left factoring",
+            "Top Down parsing - Recursive Descent Parsing",
+            "Predictive Parsing - LL(1) Grammars",
+            "Bottom-up parsing - Handle Pruning, Shift Reduce Parsing, Operator Precedent Parsing",
+            "LR Parsers - SLR Parser, Canonical LR Parser, LALR Parser"
+          ]},
+          {"moduleNumber": 3, "title": "Semantic Analysis and Intermediate Code Generation", "units": [
+            "Syntax directed translation - Syntax directed definitions",
+            "S-attributed definitions, L-attributed definitions, Bottom-up evaluation of S-attributed definitions, Run-Time Environments",
+            "Source Language issues, Storage organization, Storage-allocation strategies",
+            "Intermediate Code Generation - Intermediate languages, Graphical representations",
+            "Three-Address code, Quadruples, Triples"
+          ]},
+          {"moduleNumber": 4, "title": "Code Optimization and Code Generation", "units": [
+            "Code Optimization - Principal sources of optimization",
+            "Machine dependent and machine independent optimizations",
+            "Local and global optimizations",
+            "Code generation - Issues in the design of a code generator",
+            "Target Language, A simple code generator"
+          ]},
+          {"moduleNumber": 5, "title": "Open Ended Module - Application Level", "units": [
+            "Learn the fundamentals of lexical analysis and parsing using Lex and Yacc, essential tools in compiler construction",
+            "Apply the concepts learned to develop a small compiler, progressively enhancing its functionality while implementing error handling and optimization strategies",
+            "Apply the concept of Bootstrapping and its significance in compiler construction",
+            "Understanding of run-time environments and storage allocation strategies",
+            "Development of a simple code generator for translating intermediate code into target code"
+          ]}
+        ],
+        "references": [
+          "Aho A.V., Ravi Sethi and D. Ullman. Compilers - Principles Techniques and Tools, Addison Wesley, 2006",
+          "D.M. Dhamdhere, System Programming and Operating Systems, Tata McGraw Hill and Company, 1996",
+          "Kenneth C. Louden, Compiler Construction - Principles and Practice, Cengage Learning Indian Edition, 2006",
+          "Tremblay and Sorenson, The Theory and Practice of Compiler Writing, Tata McGraw Hill and Company, 1984",
+          "Compiler Design in C, Allen I. Holub, Prentice Hall (Software Series)",
+          "Crafting a Compiler with C, C. N. Fischer and R. J. LeBlanc, Pearson Education",
+          "Allen I Holub, Compiler Design in C, 1st Edition, PHI Learning Pvt Ltd"
+        ]
+      },
+      {
+        "code": "CSC8CJ407",
+        "title": "Client Server Architecture",
+        "type": "Major",
+        "hasSyllabus": true,
+        "modules": [
+          {"moduleNumber": 1, "title": "Introduction to Client/Server Computing", "units": [
+            "Introduction to Client/Server computing - Driving forces behind Client/Server, Client/Server development tools",
+            "Development of client/server systems, Client/Server security",
+            "Organizational Expectations, Improving performance of client/server applications",
+            "Single system image, Downsizing and Rightsizing",
+            "Advantages of client server computing, Applications of Client/Server"
+          ]},
+          {"moduleNumber": 2, "title": "Client/Server Application Components", "units": [
+            "Classification of Client/Server Systems - Two-Tier Computing, Middleware, Three-Tier Computing",
+            "Model View Controller (MVC)",
+            "Principles behind Client/Server Systems",
+            "Client/Server Topologies",
+            "Existing Client/Server Architecture",
+            "Architecture for Business Information System"
+          ]},
+          {"moduleNumber": 3, "title": "Client/Server Systems Development", "units": [
+            "Client - Services, Request for services, RPC, Windows services, Print services, Remote boot services, other remote services, Utility Services",
+            "Dynamic Data Exchange (DDE)",
+            "Object Linking and Embedding (OLE)",
+            "Common Object Request Broker Architecture (CORBA)",
+            "Server - Detailed server functionality",
+            "Network operating system, Available platforms, Server operating system"
+          ]},
+          {"moduleNumber": 4, "title": "Client/Server Systems Development - Services and Support", "units": [
+            "Services and Support - System administration, Availability, Reliability, Scalability, Observability, Agility, Serviceability",
+            "Software Distribution, Performance, Network management",
+            "Remote Systems Management - RDP, Telnet, SSH, Security",
+            "LAN and Network Management issues, Training, Connectivity",
+            "Communication interface technology, Inter process communication"
+          ]},
+          {"moduleNumber": 5, "title": "Open Ended Module", "units": [
+            "Case Study: Client Server Architecture - Generic Client/Server Classes",
+            "Client/Server Communication via Sockets",
+            "The Server Protocol",
+            "The Client Protocol",
+            "A Two-Way Stream Connection"
+          ]}
+        ],
+        "references": [
+          "Patrick Smith and Steave Guengerich, Client/Server Computing, PHI",
+          "Dawna Travis Dewire, Client/Server Computing, TMH",
+          "Jeffrey D. Schank, Novell's Guide to Client-Server Application and Architecture, Novell Press",
+          "Robert Orfali, Dan Harkey, Jeri Edwards, Client/Server Survival Guide, Wiley-India Edition, Third Edition"
+        ]
+      },
+      {
+        "code": "CSC8CJ408",
+        "title": "Parallel Computing",
+        "type": "Major",
+        "hasSyllabus": true,
+        "modules": [
+          {"moduleNumber": 1, "title": "Principles of Parallel Algorithm Design", "units": [
+            "Parallel Processing platforms - Preliminaries, Decomposition Techniques",
+            "Characteristics of Tasks and Interactions",
+            "Mapping Techniques for Load Balancing",
+            "Methods for Containing Interaction Overheads",
+            "Parallel Algorithm Models"
+          ]},
+          {"moduleNumber": 2, "title": "Communication Operations", "units": [
+            "Basic Communication Operations - One-to-All Broadcast and All-to-One Reduction",
+            "All-to-All Broadcast and Reduction",
+            "All-Reduce and Prefix-Sum Operations",
+            "Scatter and Gather",
+            "All-to-All Personalized Communication, Circular Shift",
+            "Improving the Speed of Some Communication Operation"
+          ]},
+          {"moduleNumber": 3, "title": "Programming Using the Message Passing Paradigm", "units": [
+            "Principles of Message-Passing Programming, The Building Blocks - Send and Receive Operations",
+            "Receive Operations",
+            "MPI - The Message Passing Interface",
+            "Overlapping Communication with Computation",
+            "Collective Communication and Computation Operations",
+            "Groups and Communicators"
+          ]},
+          {"moduleNumber": 4, "title": "Programming Shared Address Space Platforms - Thread Basics", "units": [
+            "Thread Basics, Why Threads? The POSIX Thread Application Programme Interface, Synchronization Primitives in POSIX, Controlling Thread and Synchronization Attributes",
+            "Thread Cancellation, Composite Synchronization Constructs",
+            "OpenMP - a Standard for Directive Based Parallel Programming, Specifying Concurrent Tasks in OpenMP",
+            "Synchronization Constructs in OpenMP",
+            "OpenMP Applications - Parallel algorithm development for Matrix multiplication"
+          ]},
+          {"moduleNumber": 5, "title": "Open Ended Module", "units": [
+            "Case Study: Parallel Computing - Heterogeneous Parallel Computing",
+            "Data parallel computing",
+            "Device Global Memory and Data Transfer",
+            "Kernel Functions and Threading"
+          ]}
+        ],
+        "references": [
+          "Ananth Grama, Anshul Gupta, George Karypis, Vipin Kumar, Introduction to Parallel Computing, 2nd Ed, Addison-Wesley, 2003",
+          "David B. Kirk, Wen-mei W. Hwu, Programming Massively Parallel Processors: A Hands-on Approach, 3rd Ed., Morgan Kaufman, 2016",
+          "Steven Brawer, Introduction to Parallel Computing, Academic Press, 1989",
+          "Barbara Chapman, Gabriele Jost, Ruud van der Pas, Using OpenMP: Portable Shared Memory Parallel Programming, MIT Press, 2008",
+          "William Gropp, Ewing Lusk, Anthony Skjellum, Using MPI: Portable Parallel Programming with the Message-Passing Interface, 3rd Ed, MIT Press, 2014"
+        ]
+      }
+    ],
+    "researchMethodology": {
+      "code": "CSC8CJ",
+      "title": "Research Methodology",
+      "type": "Major (Research Pathway Only)",
+      "hasSyllabus": true,
+      "note": "Can be taken instead of one Elective course only by Honours with Research students.",
+      "modules": [
+        {"moduleNumber": 1, "title": "Introduction to Research Methodology", "units": [
+          "Research Methodology - An Introduction to the Meaning of Research and Objectives of Research",
+          "Motivation in Research, Types of Research",
+          "Research Approaches",
+          "Significance of Research",
+          "Research Methods versus Methodology"
+        ]},
+        {"moduleNumber": 2, "title": "Identifying, Defining and Designing Research Problem", "units": [
+          "Defining the Research Problem - What is a Research Problem? Selecting the Problem, Necessity of Defining the Problem",
+          "Technique Involved in Defining a Problem",
+          "Research Design - Meaning of Research Design, Need for Research Design",
+          "Research Methodology, Features of a Good Design",
+          "Important Concepts Relating to Research Design",
+          "Different Research Designs"
+        ]},
+        {"moduleNumber": 3, "title": "Collection, Validation and Testing of Data", "units": [
+          "Sources of Data - Primary and Secondary, Validation of Data, Data Collection Methods - Questionnaire Designing",
+          "Construction Sampling Design and Techniques - Probability Sampling and Non Probability Sampling, Scaling Techniques",
+          "Meaning and Types of Reliability - Test-Retest Reliability",
+          "Alternative Form Reliability",
+          "Internal Comparison Reliability and Scorer Reliability",
+          "Validity - Content Validity, Criterion Related Validity and Construct Validity"
+        ]},
+        {"moduleNumber": 4, "title": "Data Processing and Analysis", "units": [
+          "Processing and Analysis of Data, Processing Operations, Some Problems in Processing, Elements/Types of Analysis",
+          "Statistics in Research - Measures of Central Tendency",
+          "Measures of Dispersion, Interpretation and Report Writing",
+          "Meaning of Interpretation, Why Interpretation? Technique of Interpretation, Precaution in Interpretation",
+          "Significance of Report Writing, Different Steps in Writing Report, Layout of the Research Report"
+        ]},
+        {"moduleNumber": 5, "title": "Open Ended Module", "units": [
+          "Case Study: Research Methodology - Methods of Research",
+          "Applications of Statistical tools and Methods",
+          "Structure and components of scientific reports"
+        ]}
+      ],
+      "references": [
+        "C.R. Kothari, Research Methodology Methods and Techniques, Revised 2nd Edn., New Age International Publishers",
+        "C George Thomas, Research Methodology and Scientific Writing, Ane Books Pvt. Ltd",
+        "Garg B.L., Karadia R., Agarwal F. and Agarwal U.K., An Introduction to Research Methodology, 2002, RBSA Publishers",
+        "Panneerselvam R., Research Methodology, PHI Learning Pvt. Ltd, New Delhi, 2009",
+        "Chawala D. and N. Sondhi, Research Methodology: Concepts and cases, Vikas Publishing House Pvt. Ltd"
+      ]
+    },
+    "electivesBasket": [
+      {
+        "title": "Microprocessor and its Applications",
+        "hasSyllabus": true,
+        "modules": [
+          {"moduleNumber": 1, "title": "Introduction to Microprocessors", "units": [
+            "Basic architecture of a computer system",
+            "Advances in semiconductor technology, evolution of microprocessors",
+            "Overview of microprocessors vs microcontrollers, computer languages - high level, machine language, assembly language",
+            "8085 microprocessor (architecture and pin diagram)"
+          ]},
+          {"moduleNumber": 2, "title": "Basics of 8086 Architecture", "units": [
+            "Features of an n-bit microprocessor, 8086 architecture (block diagram, register configuration, address translation)",
+            "8086 pin configuration",
+            "Minimum and maximum mode configuration"
+          ]},
+          {"moduleNumber": 3, "title": "8086 Programming", "units": [
+            "8086 addressing modes",
+            "Instruction set - data transfer and arithmetic instructions, branch and loop instructions, string instructions, processor control instructions",
+            "Assembler directives",
+            "Sample programs - sum of n numbers, division by repeated subtraction, multiplying two 16-bit numbers, finding largest of n numbers, linear search, comparison of two strings",
+            "8086 interrupts and interrupt service routines",
+            "Procedures and macros"
+          ]},
+          {"moduleNumber": 4, "title": "Advanced Microprocessors", "units": [
+            "Features of Intel 80186 and 80286",
+            "Features of Intel 80386 and 80486",
+            "Features of Pentium processors",
+            "Features of multi-core processors",
+            "Features of i-series processors",
+            "Features of mobile processors"
+          ]},
+          {"moduleNumber": 5, "title": "Open Ended Module - 8086 Interfacing", "units": [
+            "Introduction to peripheral interfacing, case studies of any 3 interfacing ICs",
+            "Programmable Peripheral Interface (8255)",
+            "Programmable DMA Controller (8257)",
+            "Programmable Interrupt Controller (8259)",
+            "Programmable Interval Timer (8253)",
+            "Interfacing output displays (8212)",
+            "Programmable communication interface (8251A)"
+          ]}
+        ],
+        "references": []
+      },
+      {
+        "title": "System Software",
+        "hasSyllabus": true,
+        "modules": [
+          {"moduleNumber": 1, "title": "Introduction to System Programming and Assemblers", "units": [
+            "Introduction to system programming - goals of system software, system programs and systems programming",
+            "Language processors - overview, kinds, language processing activities, program execution",
+            "System tables",
+            "Assemblers - elements of assembly language programming",
+            "Design of two-pass assembler"
+          ]},
+          {"moduleNumber": 2, "title": "Macros and Macro Processors", "units": [
+            "Introduction to macros and macro processors - macro definition and call, macro expression",
+            "Nested macro calls",
+            "Design of macro processor"
+          ]},
+          {"moduleNumber": 3, "title": "Linkers and Loaders, Scanning and Parsing", "units": [
+            "Relocation and linking concepts",
+            "Design of linkers",
+            "Self-locating program",
+            "Loaders - absolute loader, relocating loader"
+          ]},
+          {"moduleNumber": 4, "title": "Compilers, System Calls and Libraries", "units": [
+            "Data structures used in compilers",
+            "Phases of a compiler - introduction, lexical analysis, syntax analysis, semantic analysis, intermediate code generation",
+            "Code optimisation - optimisation transformation, local optimisation, global optimisation, code generation",
+            "Passes of compiler",
+            "System calls and their implementation",
+            "Standard C library functions for system calls"
+          ]},
+          {"moduleNumber": 5, "title": "Open Ended Module - Case Studies", "units": [
+            "Case studies of lexical and syntax analyzers - LEX and YACC",
+            "System programs using system calls"
+          ]}
+        ],
+        "references": [
+          "D.M. Dhamdhere, Systems Programming and Operating Systems",
+          "John J Donovan, Systems Programming",
+          "Jim Welsh and R M McKeag, Structured System Programming, Prentice Hall"
+        ]
+      },
+      {
+        "title": "Social Network Analysis",
+        "hasSyllabus": true,
+        "modules": [
+          {"moduleNumber": 1, "title": "Introduction to Social Network Data Analytics", "units": [
+            "Introduction to social network analysis",
+            "Online social networks research issues and topics",
+            "Statistical properties of social networks - preliminaries",
+            "Static properties, dynamic properties",
+            "Challenges of social network streams"
+          ]},
+          {"moduleNumber": 2, "title": "Random Walks in Social Networks", "units": [
+            "Random walks on graphics, walks based on proximity measures",
+            "Other graph-based proximity measures",
+            "Graph theoretic measures for semi-supervised learning",
+            "Clustering with random walk-based measures",
+            "Applications in computer vision, text analysis, evaluation and datasets",
+            "Link prediction and data sources"
+          ]},
+          {"moduleNumber": 3, "title": "Community Discovery in Social Networks", "units": [
+            "Communities in context",
+            "Core methods - KL algorithm, special algorithms",
+            "Markov clustering, other approaches",
+            "Emerging fields and problems - community discovery in dynamic networks",
+            "Heterogeneous networks, directed networks",
+            "Coupling content and relationship information for community discovery"
+          ]},
+          {"moduleNumber": 4, "title": "Link Prediction in Social Networks", "units": [
+            "Background, feature-based link prediction, Bayesian probabilistic models",
+            "Probabilistic relational models",
+            "Linear algebraic methods",
+            "Link predictions - the Katz score, hitting and commute time",
+            "Rooted PageRank, SimRank"
+          ]},
+          {"moduleNumber": 5, "title": "Open Ended Module", "units": [
+            "Case study - Social Influence Analysis: influence-related statistics, social similarity and influence, influence maximization in viral marketing"
+          ]}
+        ],
+        "references": [
+          "Charu C. Aggarwal, Social Network Data Analytics, Springer Science+Business Media, LLC, 2011",
+          "R. Zafarani, M. A. Abbasi, and H. Liu, Social Media Mining: An Introduction, Cambridge University Press, 2014",
+          "Krishna Raj P M, Ankith Mohan, K G Srinivasa, Practical Social Network Analysis with Python, Springer",
+          "Liu, Bing, Web Data Mining, Springer-Verlag Berlin Heidelberg, 2007",
+          "Chakrabarti, Soumen, Mining the Web: Discovering Knowledge from Hypertext Data, Morgan Kaufmann, 2003",
+          "Scime, Anthony (ed.), Web Mining: Applications and Techniques, IGI Global, 2005"
+        ]
+      },
+      {
+        "title": "Advanced Distributed Computing",
+        "hasSyllabus": true,
+        "modules": [
+          {"moduleNumber": 1, "title": "Introduction to Distributed Systems", "units": [
+            "Goals of distributed systems, relation to parallel systems",
+            "Synchronous versus asynchronous execution, design issues and challenges",
+            "Types of distributed systems",
+            "Distributed system models",
+            "Hardware and software concepts related to distributed systems, middleware models"
+          ]},
+          {"moduleNumber": 2, "title": "Distributed Computing and Communication", "units": [
+            "Distributed computing and communication design principles - a model of distributed executions",
+            "Models of communication networks, global state of distributed system",
+            "Models of process communication",
+            "Communication and coordination - shared memory, consistency, atomicity",
+            "Message-passing, consensus, conditional actions, critical paths",
+            "Scalability and cache coherence in multiprocessor systems, synchronization mechanism"
+          ]},
+          {"moduleNumber": 3, "title": "Election Algorithm, Global State and Termination Detection", "units": [
+            "Logical time - a framework for a system of logical clocks, scalar time, vector time",
+            "Leader election algorithm - bully algorithm, ring algorithm",
+            "System model and definitions, snapshot algorithm for FIFO channels - Chandy-Lamport algorithm",
+            "Termination detection - system model of a distributed computation",
+            "Termination detection using distributed snapshots",
+            "Termination detection by weight throwing, spanning-tree-based algorithm"
+          ]},
+          {"moduleNumber": 4, "title": "Mutual Exclusion and Deadlock Detection", "units": [
+            "Distributed mutual exclusion algorithms - system model, requirements of mutual exclusion algorithm",
+            "Quorum-based mutual exclusion algorithms - Maekawa's algorithm",
+            "Token-based algorithm - Suzuki-Kasami's broadcast algorithm",
+            "Deadlock detection in distributed systems - system model, deadlock handling strategies",
+            "Issues in deadlock detection, models of deadlocks"
+          ]},
+          {"moduleNumber": 5, "title": "Open Ended Module", "units": [
+            "Case study - Distributed Shared Memory and Failure Recovery: Lamport's bakery algorithm",
+            "Checkpointing and rollback recovery - system model, consistent and inconsistent states, different types of messages, issues in failure recovery, checkpoint-based recovery, log-based rollback recovery"
+          ]}
+        ],
+        "references": [
+          "Ajay D. Kshemkalyani and Mukesh Singhal, Distributed Computing: Principles, Algorithms, and Systems, Cambridge University Press, 2011",
+          "George Coulouris, Jean Dollimore, Tim Kindberg and Gordon Blair, Distributed Systems: Concepts and Design, Addison Wesley, 5th edition",
+          "Kai Hwang, Geoffrey C Fox, Jack J Dongarra, Distributed and Cloud Computing - From Parallel Processing to the Internet of Things, Morgan Kaufmann Publishers, 2012",
+          "Sukumar Ghosh, Distributed Systems: An Algorithmic Approach, CRC Press, 2nd edition, 2015",
+          "Maarten Van Steen, Andrew S. Tanenbaum, Distributed Systems, Prentice Hall of India, 3rd edition, 2017",
+          "Randy Chow and Theodore Johnson, Distributed Operating Systems and Algorithm Analysis, Pearson Education India, 1st edition, 2009",
+          "Valmir C. Barbosa, An Introduction to Distributed Algorithms, MIT Press, 2003"
+        ]
+      },
+      {
+        "title": "Cyber Forensic",
+        "hasSyllabus": true,
+        "modules": [
+          {"moduleNumber": 1, "title": "Introduction to Cyber Forensics", "units": [
+            "Computer forensics fundamentals - what is computer forensics, use in law enforcement, computer forensics services",
+            "Computer forensics assistance - human resources, benefits of professional forensics methodology, steps taken by specialists",
+            "Computer forensics technology - business, military, law enforcement",
+            "Vendor and computer forensics services - types of services, criteria for vendor selection",
+            "Cyber forensics tools and case studies - disk imaging (EnCase, FTK), file analysis (FileInsight and ExifTool)"
+          ]},
+          {"moduleNumber": 2, "title": "Computer Forensics Evidence", "units": [
+            "Computer forensics evidence and capture - why collect evidence, types of evidence, the rules of evidence, volatile evidence",
+            "Data recovery - definition, data backup and recovery, role of backup in data recovery",
+            "Identification of data - timekeeping, forensic identification and analysis of technical surveillance devices, reconstructing past events",
+            "Controlling contamination - the chain of custody, reconstructing the attack, the digital crime scene, investigating cybercrime, web attacks, network traffic"
+          ]},
+          {"moduleNumber": 3, "title": "Forensic Analysis and Validation", "units": [
+            "Computer image verification and authentication - special needs of evidential authentication",
+            "Computer forensic analysis - determining what data to collect and analyse, validating forensic data, addressing data-hiding techniques",
+            "Network forensics - overview, performing live acquisitions, developing standard procedures",
+            "Network forensic tools - Wireshark, tcpdump, NetworkMiner, network traffic analysis tools",
+            "Ethical hacking - essential terminology, Windows hacking, malware, scanning, cracking"
+          ]},
+          {"moduleNumber": 4, "title": "Cyber Crime and Cyber Law", "units": [
+            "Mobile device forensics - understanding mobile device forensic, acquisition procedures for cell phones and mobile devices",
+            "Cyber crimes - types against individuals and institutions, state offenses and punishments",
+            "Digital signature - public/private key concepts, certification authorities and their role",
+            "E-contracting and E-governance - features, formation, types, models",
+            "Cyber law - understanding cyber space, defining cyber law, scope and jurisprudence",
+            "Indian cyber law - overview of Indian legal system, introduction to IT Act 2000, amendments"
+          ]},
+          {"moduleNumber": 5, "title": "Open Ended Module - Trends in Software Engineering", "units": [
+            "Case study; simulate real-world cyber incidents and develop incident response plans",
+            "Comprehensive cyber forensics project integrating concepts from multiple areas of study",
+            "Apply forensic techniques to investigate a real or simulated cyber incident and produce a detailed report"
+          ]}
+        ],
+        "references": [
+          "Computer Forensics: Computer Crime Scene Investigation, 2nd Edition, John R. Vacca, Charles River Media, 2005",
+          "Cyber Forensics - Concepts and Approaches, Ravi Kumar and B Jain, 2006, ICFAI University Press",
+          "Understanding Cryptography: A Textbook for Students and Practitioners, Christof Paar, Jan Pelzl, 2nd Edition, Springer, 2010",
+          "Live Hacking: The Ultimate Guide to Hacking Techniques and Countermeasures, Ali Jahangiri, 1st edition, 2009",
+          "Computer Forensics: Investigating Network Intrusions and Cyber Crime, EC-Council Press Series, 2010"
+        ]
+      },
+      {
+        "title": "Ethical Hacking",
+        "hasSyllabus": true,
+        "modules": [
+          {"moduleNumber": 1, "title": "Fundamentals of Ethical Hacking", "units": [
+            "Information security overview, introduction to hacking, importance of security, elements of security",
+            "Hacking concepts and hacker classes, phases of hacking cycle",
+            "Ethical hacking tools, threat and threat sources, malware and components of malware",
+            "Types of malware, types of hackers",
+            "Common hacking methodologies, benefits and challenges of ethical hacking"
+          ]},
+          {"moduleNumber": 2, "title": "Foot Printing and Reconnaissance", "units": [
+            "Foot printing concepts, use of foot printing",
+            "Information gathering, types of foot printing, website foot printing",
+            "Foot printing through search engines, social networking sites",
+            "Foot printing tools, understanding the information gathering process",
+            "Network scanning, port scanning",
+            "Tools used for the reconnaissance phase"
+          ]},
+          {"moduleNumber": 3, "title": "System Hacking", "units": [
+            "Password cracking - types of password attacks",
+            "Password cracking tools and vulnerabilities",
+            "Identity theft - social engineering and tools",
+            "Types of attacks and their common prevention mechanisms",
+            "Keystroke logging, denial of service (DoS/DDoS)",
+            "Waterhole attack, brute force, phishing and fake WAP, session hijacking"
+          ]},
+          {"moduleNumber": 4, "title": "Penetration Testing", "units": [
+            "Introduction to penetration testing, types of penetration testing",
+            "Phases of penetration testing",
+            "Pen testing, types of pen testing",
+            "Tools of penetration testing, testing web applications for vulnerabilities"
+          ]},
+          {"moduleNumber": 5, "title": "Open Ended Module - Mobile, Cloud and IoT Based Attacks, Kali Linux", "units": [
+            "Mobile platform attack",
+            "Cloud level attacks and tools",
+            "IoT-based attacking tools",
+            "Kali Linux"
+          ]}
+        ],
+        "references": [
+          "Michael T. Simpson, Kent Backman, James E. Corley, Hands on Ethical Hacking and Network Defense, Cengage Learning, 2013",
+          "EC-Council, Ethical Hacking and Countermeasures Attack Phases, Cengage Learning",
+          "James S. Tiller, The Ethical Hack: A Framework for Business Value Penetration Testing, Auerbach Publications, CRC Press",
+          "Rob Wilson, Hands-On Ethical Hacking and Network Defense, Cengage Learning, 2022",
+          "Rafay Boloch, Ethical Hacking and Penetration Testing Guide, CRC Press, 2014"
+        ]
+      },
+      {
+        "title": "Expert Systems",
+        "hasSyllabus": true,
+        "modules": [
+          {"moduleNumber": 1, "title": "Introduction to Fuzzy Logic", "units": [
+            "Overview of fuzzy logic",
+            "Fuzzy sets and membership functions",
+            "Fuzzy operations - union, intersection, complement",
+            "Basic principles of fuzzy logic, fuzzification and defuzzification",
+            "Linguistic variables and terms"
+          ]},
+          {"moduleNumber": 2, "title": "Fuzzy Inference Systems (FIS) and Fuzzy Logic Applications", "units": [
+            "Mamdani FIS - rule-based systems in fuzzy logic, rule base and implication methods",
+            "Sugeno FIS - structure and operation, comparison with Mamdani FIS",
+            "Basic structure of fuzzy logic controllers (FLCs)",
+            "Rule-based systems and fuzzy inference",
+            "Applications of fuzzy logic controllers"
+          ]},
+          {"moduleNumber": 3, "title": "Introduction to Expert Systems and Rule-Based Systems", "units": [
+            "Definition and characteristics of expert systems",
+            "Knowledge representation and reasoning",
+            "Expert system components - knowledge base, inference engine, user interface, examples and applications",
+            "Rule-based systems and production rules, forward and backward chaining",
+            "Inference mechanisms in expert systems, examples of rule-based expert systems"
+          ]},
+          {"moduleNumber": 4, "title": "Introduction to SCILAB/MATLAB Programming", "units": [
+            "SCILAB/MATLAB environment and basic navigation, variables, data types, basic operations, script files",
+            "Conditional statements, loop structures",
+            "Logical operators and relational expressions, vectorized and element-wise operations",
+            "Arrays, matrices, vectors, cell arrays and structures, indexing/slicing, multidimensional arrays",
+            "Basic file I/O operations, data visualization, statistical analysis, fuzzy logic toolbox, expert system development tools"
+          ]},
+          {"moduleNumber": 5, "title": "Open Ended Module", "units": [
+            "Case studies - real-world applications and their impact",
+            "Technological challenges - addressing limitations and exploring new solutions",
+            "Future prospects - predictions and potential advancements in the field"
+          ]}
+        ],
+        "references": [
+          "Timothy J. Ross, Fuzzy Logic with Engineering Applications",
+          "Joseph C. Giarratano and Gary D. Riley, Expert Systems: Principles and Programming",
+          "George J. Klir and Bo Yuan, Fuzzy Sets and Fuzzy Logic: Theory and Applications",
+          "Efraim Turban, Jay E. Aronson, and Ting-Peng Liang, Expert Systems: Principles and Case Studies",
+          "S.N. Sivanandam, S. Sumathi, and S. N. Deepa, Introduction to Fuzzy Logic using MATLAB",
+          "S. Nagar, Introduction to Scilab: For Engineers and Scientists, Apress, 2017"
+        ]
+      }
+    ]
+  }
+}
